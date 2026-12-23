@@ -11,7 +11,7 @@
 \newcommand{\cG}{\mathcal{G}}
 \title{The factor $\log n$ after ETH:\\ tight resolution bounds for SAT in $d$ dimensions,\\ and where the new algorithms gain}
 \author{Ajay Andrews\\ \small Independent researcher, India \quad \texttt{ajayandrews@carbonailabs.in}}
-\date{Preprint v4, 23 December 2026 (v1: 9 December 2026, doi:10.5281/zenodo.25014183)}
+\date{Preprint v5, 23 December 2026 (v1: 9 December 2026, doi:10.5281/zenodo.25014183; v4: 23 December 2026, doi:10.5281/zenodo.25551405)}
 \begin{document}
 \maketitle
 
@@ -21,15 +21,18 @@ about $2^{n/\sqrt{\log n}}$, and the hypothesis proposed in place of ETH cannot 
 We show where that logarithm lives on a natural class of formulas, and how much of it the new algorithms remove.
 Call a CNF formula \emph{$d$-growth-bounded} if every ball of radius $r\ge1$ in its primal graph contains at most $Cr^d$
 variables. For resolution, the proof system behind CDCL solvers, the cost on this class is exactly
-$2^{\Theta(n^{1-1/d}\log n)}$, with no complexity assumption (first published 9 December 2026). On a family inside the
-class built from random 3-CNFs, every CDCL solver needs $2^{\Omega(n^{1-1/d}\log n)}$, while the announced algorithms, if
-correct, run in time $2^{O(n^{1-1/d}\sqrt{\log n})}$: they save a factor $\sqrt{\log n}$, and the saving lies inside
-the same factor $\log n$. Under the Satisfiability Hypothesis of Stearns and Hunt, which the refutations do not affect,
+$2^{\Theta(n^{1-1/d}\log n)}$, with no complexity assumption (first published 9 December 2026). The hard formulas are
+Tseitin formulas, which Gaussian elimination solves in polynomial time, so this is a statement about resolution, not
+about SAT. On a second family inside the class, built from random 3-CNFs and not a linear system, every CDCL solver
+needs $2^{\Omega(n^{1-1/d}\log n)}$, while any algorithm with the running time announced with the refutations runs in
+time $2^{O(n^{1-1/d}\sqrt{\log n})}$: it saves a factor $\sqrt{\log n}$, and the saving lies inside the same factor
+$\log n$. Under the Satisfiability Hypothesis of Stearns and Hunt, which the refutations do not affect,
 the construction rules out $2^{O(n^{1-1/d-\varepsilon})}$ algorithms, but there the factor $\log n$ is lost.
 
-The upper bound $2^{O(n^{1-1/d}\log n)}$ for SAT follows from a separation-profile bound of Gournay and Le~Coz and the
-treewidth--separation theorem of Dvo\v{r}\'ak and Norin. The resolution lower bound combines a recent theorem of
-Itsykson and Smirnov with formulas subdivided at the scale Munaro (2026) uses for separation lower bounds. On subgraphs
+The upper bound $2^{O(n^{1-1/d}\log n)}$ for SAT follows from low-diameter decompositions (equivalently, the
+separation-profile bound of Gournay and Le~Coz) and the treewidth--separation theorem of Dvo\v{r}\'ak and Norin. The
+resolution lower bound transfers Urquhart's bound for Tseitin formulas on expanders, by a substitution, to formulas
+subdivided at the scale Munaro (2026) uses for separation lower bounds. On subgraphs
 of fixed powers of $\mathbb{Z}^d$ the corresponding bound is $2^{\Theta(n^{1-1/d})}$, so for resolution the extra
 $\log n$ is caused by the absence of uniform multi-scale structure. A lower bound for general algorithms under ETH, from
 earlier versions, is kept; if the refutations are correct it carries no information. We also record a single-scale
@@ -47,11 +50,12 @@ statements on the author's contribution and the use of AI tools, and reports all
 \paragraph{Why this matters.} The refutations of ETH announced in October 2026~\cite{oa,an} removed the hypothesis
 behind hundreds of tight lower bounds. The framework proposed in its place~\cite{mit} keeps their exponents up to an
 arbitrarily small loss, but, as its authors note, it cannot distinguish logarithmic factors. This note gives, to the
-author's knowledge, the first exact exponent for SAT on a class defined by dimension that includes its logarithmic
-factor and needs no hypothesis: for resolution and CDCL solvers, formulas of growth dimension $d$ cost exactly
-$2^{\Theta(n^{1-1/d}\log n)}$ (Theorem~\ref{thm:res}, first published on 9 December 2026). It also shows where the new
-algorithms act. On a family that is hard for every CDCL solver, they would remove a factor $\sqrt{\log n}$ from the
-exponent, and that saving falls inside the same factor $\log n$ (Theorem~\ref{thm:sep}). The dimension measured inside
+author's knowledge, the first exact exponent for resolution on a class defined by dimension that includes its
+logarithmic factor and needs no hypothesis: refuting formulas of growth dimension $d$ costs exactly
+$2^{\Theta(n^{1-1/d}\log n)}$ for resolution, and so for CDCL viewed as a proof system (Theorem~\ref{thm:res}, first
+published on 9 December 2026). It also shows where the new algorithms act. On a family that is hard for every CDCL
+solver, an algorithm with the announced running time removes a factor $\sqrt{\log n}$ from the exponent, and that saving
+falls inside the same factor $\log n$ (Theorem~\ref{thm:sep}). The dimension measured inside
 a formula sets the exponent; the factor $\log n$ records whether that dimension is uniform across scales; and this
 factor is exactly where the established solvers, the new algorithms and the hypothesis that replaces ETH part ways.
 
@@ -62,6 +66,22 @@ a summary of the findings on the factor $\log n$ (Section~\ref{sec:results}). No
 earlier theorem or proof has changed. Theorem~\ref{thm:res} first appeared in version~1 of this note (9 December 2026,
 doi:10.5281/zenodo.25014183). The remark on the factor $\log n$ and Theorem~\ref{thm:sep} are new in version~4; to the author's knowledge, none
 of Theorem~\ref{thm:res}, Theorem~\ref{thm:sep} and that remark has been stated before.
+
+\paragraph{Changes in v5.} No theorem statement is weakened and none is withdrawn; v5 corrects proofs, scope and
+wording. (1)~The lower bound of Theorem~\ref{thm:res} is now proved from Urquhart's classical theorem by a substitution
+(Lemma~\ref{lem:subst}, moved forward); v4 said it depended on the 2026 theorem of Itsykson and Smirnov, which is not
+needed. (2)~The proof of Theorem~\ref{thm:up} now uses low-diameter decompositions; the device $G\sqcup\mathbb{Z}^d$ of
+earlier versions is removed, and the constant is shown to depend only on $d$ and $C$. (3)~The statement ``exactly'' for
+CDCL is given its scope: it holds for CDCL as a proof system (Pipatsrisawat--Darwiche); for deterministic solvers with
+standard heuristics the matching upper bound is open (after Theorem~\ref{thm:res}). Pointed out by S.~Szeider. (4)~The
+abstract states that Theorem~\ref{thm:res} concerns resolution, since Gaussian elimination solves Tseitin formulas (as
+\S\ref{sec:res} already said); a CryptoMiniSat run confirms this on the exact formulas. Pointed out by S.~Szeider.
+(5)~Theorem~\ref{thm:sep}(b) is stated under an explicit premise on running time, so that it holds whether or not the
+announced proofs are correct, and a remark records that the saving is asymptotic only (Dias--Lima). (6)~The numerical
+check is corrected: the 23 December rerun used chains of one vertex at the two smallest sizes, below the range $k\ge2$
+of \S\ref{sec:low}, and its fitted rate included runs stopped at the conflict limit. (7)~Lemma~\ref{lem:growth}: the
+``starting edge'' is defined. (8)~References to work that appeared around and after version~1 are added
+(\S\ref{sec:related}).
 
 \paragraph{Status of ETH.} Versions 1--3 described the bound as tight under ETH and did not mention that refutations of ETH
 had been announced in October 2026 by OpenAI~\cite{oa} and Anthropic~\cite{an}, before version~1 appeared. The author has not
@@ -80,25 +100,26 @@ This does not settle the complexity of the whole class.
 For a CNF $F$ on $n$ variables, the \emph{primal graph} $G_F$ has the variables as vertices and joins two variables
 that occur together in a clause. $B(v,r)$ is the closed ball of radius $r$ in $G_F$. For real $d>1$ and $C\ge1$ let
 $\cG_{d,C}$ be the set of CNFs with $|B(v,r)|\le C r^d$ for every vertex $v$ and every integer $r\ge1$. Taking $r=1$
-shows that formulas in $\cG_{d,C}$ have maximum primal degree $<C$, hence bounded occurrence and (up to subsumption)
-bounded clause width.
+shows that formulas in $\cG_{d,C}$ have maximum primal degree $<C$, hence, after removing duplicate clauses, bounded
+occurrence and bounded clause width.
 
 \section{Results}\label{sec:results}
 \noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\smallskip
 \textbf{Summary of findings: the factor $\log n$.} On $d$-growth-bounded formulas:
 \begin{itemize}
-\item \textbf{Resolution and CDCL} (Theorem~\ref{thm:res}, no assumption; first stated in v1, 9 December 2026): the
-cost is exactly $2^{\Theta(n^{1-1/d}\log n)}$. The factor $\log n$ is present and tight.
-\item \textbf{The algorithms announced with the refutations of ETH}~\cite{oa,an} (Theorem~\ref{thm:sep}, conditional on
-their correctness): on a family of formulas built from random 3-CNFs, on which resolution needs
-$2^{\Omega(n^{1-1/d}\log n)}$, they would run in time $2^{O(n^{1-1/d}\sqrt{\log n})}$. They remove at least a factor
-$\sqrt{\log n}$ of the exponent; no larger saving is known on this family.
+\item \textbf{Resolution} (Theorem~\ref{thm:res}, proved, no assumption; first stated in v1, 9 December 2026): the
+cost is exactly $2^{\Theta(n^{1-1/d}\log n)}$. The factor $\log n$ is present and tight. The lower bound holds for every
+CDCL solver; the upper bound holds for CDCL as a proof system.
+\item \textbf{The running time announced with the refutations of ETH}~\cite{oa,an} (Theorem~\ref{thm:sep}, proved
+under that running time as a premise): on a family of formulas built from random 3-CNFs, on which resolution needs
+$2^{\Omega(n^{1-1/d}\log n)}$, such an algorithm runs in time $2^{O(n^{1-1/d}\sqrt{\log n})}$. It removes at least a
+factor $\sqrt{\log n}$ of the exponent, asymptotically; no larger saving is known on this family.
 \item \textbf{The post-ETH lower-bound framework}~\cite{mit} (Corollary~\ref{cor:sh}, under SH): general algorithms
 need more than $2^{O(n^{1-1/d-\varepsilon})}$. Here the factor $\log n$ cannot be seen; the framework ``absorbs
 logarithmic factors in the exponent''~\cite{mit}.
 \end{itemize}
-So the factor $\log n$ is the place where the three bodies of work meet: proved for resolution, partly removed by the new
-algorithms, and invisible to the hypothesis that replaces ETH.\smallskip}}
+So the factor $\log n$ is the place where the three bodies of work meet: proved for resolution, partly removed under the announced
+running time, and invisible to the hypothesis that replaces ETH.\smallskip}}
 \medskip
 
 The main result is Theorem~\ref{thm:res} in Section~\ref{sec:res}: for resolution, the exponent $n^{1-1/d}\log n$ is tight on
@@ -121,7 +142,7 @@ $2^{\Theta(n^{1-1/d}\log n)}$.
 
 \paragraph{Comparison with $\mathbb{Z}^d$ (corrected in v2).} If the primal graph of $F$ is a subgraph of a fixed
 power of $\mathbb{Z}^d$ (a class of bounded Assouad--Nagata dimension), then $G_F$ has balanced separators of size
-$O(n^{1-1/d})$ (Hume), so SAT is decidable in time $2^{O(n^{1-1/d})}$ unconditionally. Version~1 of this note
+$O(n^{1-1/d})$ (Miller--Teng--Thurston--Vavasis~\cite{mttv}), so SAT is decidable in time $2^{O(n^{1-1/d})}$ unconditionally. Version~1 of this note
 attributed a matching ETH lower bound for every $d$ to de~Berg, Bodlaender, Kisfaludi-Bak, Marx and van~der~Zanden.
 That paper proves $2^{\Omega(n^{1-1/d})}$ ETH lower bounds for \emph{graph problems} on $d$-dimensional grid graphs,
 by reductions from (3,3)-SAT; its SAT-level grid result (Theorem~24, Grid Embedded SAT) is two-dimensional. We
@@ -152,16 +173,32 @@ matching lower bound for SAT itself is open here. The Cube Wiring theorem of de~
 $d\ge3$) may give it by the same equality-chain argument, but we have not checked the details.
 
 \section{Proof of Theorem~\ref{thm:up}}
-Let $G=G_F$ and $\Gamma=G\sqcup\mathbb{Z}^d$. Then $\Gamma$ is an infinite bounded-degree graph with
-$|B(x,r)|\le C' r^d$. By Gournay--Le~Coz (Thm.~1.2, growth-only case), its separation profile satisfies
-$\mathrm{Sep}(s)\le K s^{1-1/d}\log s$. In the equivalent Benjamini--Schramm--Tim\'ar form, every finite
-$S\subseteq V(\Gamma)$ with $|S|\le s$ contains at most $K' s^{1-1/d}\log s$ vertices whose removal leaves components of
-size $\le|S|/2$. Applying this to every $S\subseteq V(G)$, every subgraph of $G$ has a balanced separator of size
-$\le K' n^{1-1/d}\log n$. By Dvo\v{r}\'ak--Norin, $\mathrm{tw}(G)\le 15K' n^{1-1/d}\log n=:w$. Korhonen's algorithm
+\begin{lemma}[separators]\label{lem:sep}
+For every real $d>1$ and $C\ge1$ there is $K=K(d,C)$ such that every finite graph $H$ with $|B_H(v,r)|\le Cr^d$ for all
+$v$ and all integers $r\ge1$ has a set $S$ of at most $K N^{1-1/d}\log N$ vertices, $N=|V(H)|\ge2$, such that every
+component of $H-S$ has at most $N/2$ vertices.
+\end{lemma}
+\begin{proof}
+If $N<4C$ take $S=V(H)$. Otherwise let $\Delta=(N/2C)^{1/d}\ge1$. A low-diameter decomposition (Bartal~\cite{bartal};
+for graphs also Miller--Peng--Xu~\cite{mpx}) is a random partition of $V(H)$ into clusters of diameter at most $\Delta$,
+measured in $H$, such that each edge has its endpoints in different clusters with probability at most
+$\beta\log N/\Delta$, for an absolute constant $\beta$. A cluster of diameter at most $\Delta$ lies in a ball
+$B_H(v,\Delta)$, so it has at most $C\Delta^d=N/2$ vertices. Since $H$ has maximum degree $<C$ (take $r=1$), it has
+fewer than $CN/2$ edges, so the expected number of edges between clusters is at most
+$(CN/2)\,\beta\log N\,(2C/N)^{1/d}$. Fix a partition with at most this many such edges and let $S$ contain one endpoint
+of each. Every edge of $H-S$ joins two vertices of the same cluster, so every component of $H-S$ lies in one cluster
+and has at most $N/2$ vertices. Hence $|S|\le \beta C^{1+1/d}2^{1/d-1} N^{1-1/d}\log N$; with $\log$ to base 2,
+$K=\max(\beta C^{1+1/d}2^{1/d-1},\,4C)$ covers both cases.
+\end{proof}
+Let $G=G_F$, with $n$ vertices. Every subgraph $H$ of $G$ satisfies the growth bound of $G$, since distances in $H$ are at
+least those in $G$. By Lemma~\ref{lem:sep}, every subgraph of $G$ has a balanced separator of size at most
+$K n^{1-1/d}\log n$. By Dvo\v{r}\'ak--Norin, $\mathrm{tw}(G)\le 15K n^{1-1/d}\log n=:w$. Korhonen's algorithm
 computes a tree decomposition of width $\le 2w+1$ in time $2^{O(w)}n$. Dynamic programming over its bags (at most
-$2^{2w+2}$ partial assignments each) decides SAT in time $2^{O(w)}\mathrm{poly}(n)$. \qed
+$2^{2w+2}$ partial assignments each) decides SAT in time $2^{O(w)}\mathrm{poly}(n)$. All constants depend only on $d$
+and $C$. The same bound on separators follows from the separation profile of Gournay and Le~Coz~\cite{glc} (Thm.~1.2);
+the decomposition shows where the factor $\log n$ comes from: the probability that a short edge is cut. \qed
 
-\section{Proof of Theorem~\ref{thm:low}}
+\section{Proof of Theorem~\ref{thm:low}}\label{sec:low}
 \begin{lemma}[hard source]\label{lem:src}
 Assume ETH. There is $\delta>0$ such that SAT has no $2^{\delta N}$ algorithm on CNFs with $N$ variables, each
 occurring in at most 3 clauses, clauses of width 2 or 3, and $M=O(N)$ clauses.
@@ -195,7 +232,9 @@ We consider three ranges of $r$.
 \emph{Short radius, $r<k-1$.} The ball meets at most two skeleton nodes (variable nodes or clause cliques) and the
 $\le6$ chain segments leaving them, so $|B|\le 9r\le 9r^d$.
 
-\emph{Medium radius.} Write $r=t(k-1)$ with $t\ge1$. A path of length $r$ that leaves its starting chain must
+\emph{Medium radius.} Every vertex other than a variable node lies on the chain of exactly one $I$-edge; call this edge
+the \emph{starting edge} of $v$. For a variable node $v$, let the starting edge be any $I$-edge at $v$. Write
+$r=t(k-1)$ with $t\ge1$. A path of length $r$ that leaves its starting chain must
 traverse every intermediate chain completely, at a cost of $\ge k-1$ steps each. So it passes through at most
 $\lfloor t\rfloor$ intermediate chains, and every chain it meets belongs to an $I$-edge incident to a vertex of $I$
 within $I$-distance $\lfloor t\rfloor$ of an endpoint of the starting edge. Since $I$ has maximum degree 3, there are at
@@ -208,7 +247,8 @@ $2\le 2^d(k-1)^{d-1}$, so $\max(2,m/T^d)\le 2^d(k-1)^{d-1}$. Hence $2^t\le 2^d(k
 \[ |B|\le 54\cdot2^d\,(t(k-1))^d=54\cdot2^d r^d\le 96\cdot2^d r^d. \]
 
 \emph{Large radius, $t>T$.} Use $|B|\le n\le 2.5\,km$ and $m\le T^dk^{d-1}$:
-\[ |B|\le 2.5\,T^dk^d\le 2.5\cdot2^d\,(T(k-1))^d\le 2.5\cdot2^d r^d. \qedhere \]
+\[ |B|\le 2.5\,T^dk^d\le 2.5\cdot2^d\,(T(k-1))^d\le 2.5\cdot2^d r^d. \]
+The three ranges give $54\cdot2^d$; we keep the constant $96\cdot2^d$ of earlier versions.
 \end{proof}
 
 \begin{lemma}[size]\label{lem:size}
@@ -243,15 +283,14 @@ $2^{o(N)}$ and $2^{o(N\log N)}$ both become $2^{O(N^{1-\varepsilon})}$ under SH~
 factor in the present setting.
 \begin{itemize}
 \item For resolution, and so for CDCL solvers, it is not lost: Theorem~\ref{thm:res} gives $2^{\Theta(n^{1-1/d}\log n)}$
-with no hypothesis. This depends on the lower bound of~\cite{is} having no logarithmic loss. The earlier bound
-$2^{\Omega(\mathrm{tw}(G)/\log|V(G)|)}$ for regular resolution~\cite{irss} would give only $2^{\Omega(n^{1-1/d})}$ here, the
-same as on grids, so the factor $\log n$ would cancel. A bound without the loss was known for regular resolution on
-every connected graph~\cite{irs}. CDCL runs give unrestricted, not necessarily regular, refutations, so the statement
-for CDCL solvers needs the unrestricted bound of~\cite{is}.
+with no hypothesis. The proof transfers Urquhart's $2^{\Omega(m)}$ bound on the core expander to the subdivided
+formula without loss. A route through general treewidth bounds would lose the factor if it used
+$2^{\Omega(\mathrm{tw}(G)/\log|V(G)|)}$~\cite{irss}, which gives only $2^{\Omega(n^{1-1/d})}$ here, the same as on grids;
+bounds without that loss are known for regular resolution~\cite{irs} and, recently, for unrestricted resolution~\cite{is}.
 \item For general algorithms it is at most partly present on the instances $F'$ of Theorem~\ref{thm:low}. Contracting the
 equality chains in polynomial time leaves a 3-CNF with $\Theta(m)$ variables and clauses, where
-$m=\Theta(n^{1-1/d}\log n)$. The algorithm of~\cite{an}, whose bound in the number of clauses is $2^{O(m/\sqrt{\log m})}$ for
-3-CNFs, would then decide $F'$ in time $2^{O(n^{1-1/d}\sqrt{\log n})}$, if that algorithm is correct. Theorem~\ref{thm:sep}
+$m=\Theta(n^{1-1/d}\log n)$. The algorithm of~\cite{an}, whose claimed bound in the number of clauses is
+$2^{O(m/\sqrt{\log m})}$ for 3-CNFs, would then decide $F'$ in time $2^{O(n^{1-1/d}\sqrt{\log n})}$, if that algorithm is correct. Theorem~\ref{thm:sep}
 makes this precise on a family that is hard for resolution and is not a linear system.
 \item By Corollary~\ref{cor:sh}, under SH these instances still need more than $2^{O(n^{1-1/d-\varepsilon})}$ time.
 \end{itemize}
@@ -268,54 +307,13 @@ $|B(v,r)|/r^d$ was 3.0--4.0, attained at $r=1$; the proved bound is $96\cdot2^d$
 $m/(n^{1-1/d}\log_2 n)$ stayed between 0.42 and 0.61, consistent with Lemma~\ref{lem:size}.
 
 \section{Main result: an unconditional bound for resolution}\label{sec:res}
-Itsykson and Smirnov recently proved (ECCC TR26-332, Thm.~1.1 = Cor.~5.4) that for every connected graph $G$ and
-every charge function $c$ with odd total charge, every resolution refutation of the Tseitin formula $T(G,c)$ has
-size $2^{\Omega(\mathrm{tw}(G))}$, with an absolute constant. They also recall the matching constructive bound: an
-unsatisfiable CNF $F$ has a (regular) resolution refutation of size $|F|^{O(1)}2^{O(\mathrm{tw}(P(F)))}$, where
-$P(F)$ is its primal graph (Broering--Lokam~\cite{bl}; Alekhnovich--Razborov~\cite{ar}).
-
-\begin{theorem}[unconditional, resolution]\label{thm:res}
-For every real $d>1$ there is $C=C(d)$ and unsatisfiable 3-CNFs in $\mathcal{G}_{d,C}$ on $n$ variables, for
-infinitely many $n$, all of whose resolution refutations have size $2^{\Omega(n^{1-1/d}\log n)}$. Conversely, every
-unsatisfiable $F\in\mathcal{G}_{d,C}$ has a resolution refutation of size $2^{O(n^{1-1/d}\log n)}$. For subgraphs of
-fixed powers of $\mathbb{Z}^d$ the corresponding bound is $2^{\Theta(n^{1-1/d})}$.
-\end{theorem}
-\begin{proof}
-Let $X$ be a cubic expander on $m$ vertices, so $\mathrm{tw}(X)=\Omega(m)$. Let $G$ be $X$ with every edge replaced
-by a path with $k$ internal vertices, $k$ as in \S4. Take any charge $c$ with odd total charge, and $F=T(G,c)$:
-one variable per edge of $G$, so $n=|E(G)|=\tfrac32 m(k+1)$. Degree-2 vertices give two 2-clauses and degree-3
-vertices give four 3-clauses.
-
-The primal graph of $F$ is the line graph $L(G)$. Every edge within distance $r$ of an edge $e=uv$ in $L(G)$ has an
-endpoint within distance $r$ of $u$ in $G$, so $|B_{L(G)}(e,r)|\le 3|B_G(u,r)|$. The proof of Lemma~\ref{lem:growth}
-applies verbatim to $G$, a degree-3 graph whose branch vertices are joined by chains of $k$ vertices. Hence
-$F\in\mathcal{G}_{d,C}$ with $C=3\cdot96\cdot2^d$. As in Lemma~\ref{lem:size}, $m=\Theta(n^{1-1/d}\log n)$.
-
-Since $X$ is a minor of $G$, $\mathrm{tw}(G)\ge\mathrm{tw}(X)=\Omega(m)$, and Itsykson--Smirnov gives the lower
-bound. The upper bound follows from the constructive bound above together with
-$\mathrm{tw}(P(F))=O(n^{1-1/d}\log n)$ (\S3).
-
-For the grid case, take Tseitin formulas on $d$-dimensional grids of side $L$: there
-$\mathrm{tw}=\Theta(L^{d-1})=\Theta(n^{1-1/d})$, and the line graph has bounded degree. The upper bound for subgraphs
-of powers of $\mathbb{Z}^d$ follows from $O(n^{1-1/d})$ separators, as in the Corollary.
-\end{proof}
-A CDCL run on an unsatisfiable formula yields a resolution refutation whose size is polynomially related to the run
-length. So Theorem~\ref{thm:res} gives an unconditional lower bound of $2^{\Omega(n^{1-1/d}\log n)}$ for every CDCL
-solver on these formulas. In a numerical check with CaDiCaL~1.5.3~\cite{cadical} ($d=2$; three random cubic graphs per core size; chains of
-$\max(2,k)$ vertices with $k$ as in \S4; at most $3\cdot10^6$ conflicts per run), the median conflict count grew from
-$68$ at $m=12$ to $2.3\cdot10^6$ at $m=80$, roughly $2^{0.22m}$; at $m=88$ and $96$ every run reached the limit.
-Rerunning the same script on 23 December 2026 reproduced every count exactly. A second run with seven graphs per
-core size and $k$ exactly as in \S4 gave the same rate, $2^{0.22m}$ by a least-squares fit over $m=12$ to $80$
-(runs that reached the limit are counted at the limit, which understates the growth); its median reached the limit
-from $m=76$. No run found a satisfying assignment. Both scripts and their outputs are included with this version.
-
-Tseitin formulas are linear systems over $\mathbb{F}_2$, so Gaussian elimination solves them in polynomial time.
-Theorem~\ref{thm:res} is therefore a statement about resolution only. Extending it to Res($\oplus$) would require
-different hard formulas.
-
-\section{Main result 2: resolution against the announced algorithms}\label{sec:sep}
-The formulas of Theorem~\ref{thm:res} are Tseitin formulas, which Gaussian elimination solves in polynomial time, so a
-gap between resolution and other algorithms on them says little. We now give a family with no such shortcut.
+Recall the Tseitin formula $T(G,c)$ of a graph $G$ with charges $c:V(G)\to\{0,1\}$: one variable $x_e$ per edge, and for
+each vertex $v$ the clauses saying that the sum of $x_e$ over edges at $v$ is $c(v)$ modulo 2. It is unsatisfiable when
+the total charge is odd and $G$ is connected. Urquhart~\cite{urq} proved that on suitable bounded-degree expanders
+every resolution refutation has size $2^{\Omega(|V(G)|)}$; Ben-Sasson and Wigderson~\cite{bw} gave the bound for every
+cubic graph with edge expansion bounded below, via refutation width. Conversely, an unsatisfiable CNF $F$ has a
+(regular) resolution refutation of size $|F|^{O(1)}2^{O(\mathrm{tw}(P(F)))}$, where $P(F)$ is its primal graph
+(Broering--Lokam~\cite{bl}; Alekhnovich--Razborov~\cite{ar}). We use one more tool.
 
 \begin{lemma}[substitution]\label{lem:subst}
 Let $\rho$ map each variable to a literal, and extend it to clauses. If a CNF $G$ has a resolution refutation with
@@ -335,14 +333,96 @@ likewise; otherwise resolve $C^*$ and $D^*$ on $\ell$ to get a clause contained 
 one clause, and $\rho(\emptyset)=\emptyset$ is not a tautology, so $\emptyset^*=\emptyset$ is derived.
 \end{proof}
 
+\begin{theorem}[unconditional, resolution]\label{thm:res}
+For every real $d>1$ there is $C=C(d)$ and unsatisfiable 3-CNFs in $\mathcal{G}_{d,C}$ on $n$ variables, for
+infinitely many $n$, all of whose resolution refutations have size $2^{\Omega(n^{1-1/d}\log n)}$. Conversely, every
+unsatisfiable $F\in\mathcal{G}_{d,C}$ has a resolution refutation of size $2^{O(n^{1-1/d}\log n)}$. For subgraphs of
+fixed powers of $\mathbb{Z}^d$ the corresponding bound is $2^{\Theta(n^{1-1/d})}$.
+\end{theorem}
+\begin{proof}
+Let $X$ be a cubic expander on $m$ vertices, so $\mathrm{tw}(X)=\Omega(m)$. Let $G$ be $X$ with every edge replaced
+by a path with $k$ internal vertices, $k$ as in \S4. Take any charge $c$ with odd total charge, and $F=T(G,c)$:
+one variable per edge of $G$, so $n=|E(G)|=\tfrac32 m(k+1)$. Degree-2 vertices give two 2-clauses and degree-3
+vertices give four 3-clauses.
+
+The primal graph of $F$ is the line graph $L(G)$. Every edge within distance $r$ of an edge $e=uv$ in $L(G)$ has an
+endpoint within distance $r$ of $u$ in $G$, so $|B_{L(G)}(e,r)|\le 3|B_G(u,r)|$. The proof of Lemma~\ref{lem:growth}
+applies verbatim to $G$, a degree-3 graph whose branch vertices are joined by chains of $k$ vertices. Hence
+$F\in\mathcal{G}_{d,C}$ with $C=3\cdot96\cdot2^d$. As in Lemma~\ref{lem:size}, $m=\Theta(n^{1-1/d}\log n)$.
+
+\emph{Lower bound.} Choose $X$ simple. Each edge $uv$ of $X$ is a chain of edges $e_0,e_1,\dots,e_k$ of $G$, from $u$ to $v$,
+whose internal vertices $w_1,\dots,w_k$ have degree 2. Let $\rho$ map $x_{e_i}$ to $x_{e_0}$ if $c(w_1)+\dots+c(w_i)$ is
+even and to $\neg x_{e_0}$ otherwise. The constraint at $w_i$ says $x_{e_{i-1}}\oplus x_{e_i}=c(w_i)$, so its two clauses
+become tautologies under $\rho$. At a vertex $v$ of $X$, the variables of the three incident chain ends go to the three
+distinct variables $x_{e_0}$ of the corresponding edges of $X$, with signs, so the clauses at $v$ become the clauses of
+a parity constraint at $v$ on the edges of $X$: these form $T(X,c')$, where $c'$ moves the charges of the internal
+vertices of each chain to one of its endpoints. The total charge is unchanged, hence odd. By Lemma~\ref{lem:subst}, a
+resolution refutation of $F$ with $S$ clauses gives one of $T(X,c')$ with at most $S$ clauses, so
+$S=2^{\Omega(m)}=2^{\Omega(n^{1-1/d}\log n)}$ by~\cite{urq,bw}. (Alternatively: $X$ is a minor of $G$, so
+$\mathrm{tw}(G)=\Omega(m)$, and the recent $2^{\Omega(\mathrm{tw})}$ bound of Itsykson and Smirnov~\cite{is} applies.)
+
+\emph{Upper bound.} It follows from the constructive bound above together with $\mathrm{tw}(P(F))=O(n^{1-1/d}\log n)$
+(\S3).
+
+For the grid case, take Tseitin formulas on $d$-dimensional grids of side $L$: there
+$\mathrm{tw}=\Theta(L^{d-1})=\Theta(n^{1-1/d})$, and the line graph has bounded degree. The upper bound for subgraphs
+of powers of $\mathbb{Z}^d$ follows from $O(n^{1-1/d})$ separators, as in the Corollary.
+\end{proof}
+A CDCL run on an unsatisfiable formula yields a resolution refutation whose size is polynomially related to the run
+length. So Theorem~\ref{thm:res} gives an unconditional lower bound of $2^{\Omega(n^{1-1/d}\log n)}$ for every CDCL
+solver on these formulas.
+
+\paragraph{CDCL: scope of ``exactly''.} Conversely, CDCL with restarts and nondeterministic decisions polynomially
+simulates resolution (Pipatsrisawat and Darwiche~\cite{pd}), so for CDCL viewed as a proof system the upper bound
+$2^{O(n^{1-1/d}\log n)}$ also holds, and the exponent is exact. For a solver with fixed heuristics this is not known. The
+best upper bound we know here comes from refutation width: formulas of bounded clause width and treewidth $w$ have
+refutations of width $O(w)$~\cite{ar}, which CDCL with random decisions and frequent restarts finds in time $n^{O(w)}$
+(Atserias, Fichte and Thurley~\cite{aft}: $O(n^{2w'+2})$ conflicts and restarts for refutation width $w'$), that is $2^{O(n^{1-1/d}\log^2 n)}$. Whether real solvers pay the extra
+factor $\log n$ is open.
+
+\paragraph{Numerical check (not part of the proof).} With CaDiCaL~1.5.3~\cite{cadical} ($d=2$; three random cubic
+graphs per core size; chains of $\max(2,k)$ vertices with $k$ as in \S\ref{sec:low}; at most $3\cdot10^6$ conflicts
+per run), the median conflict count grew from $68$ at $m=12$ to $2.3\cdot10^6$ at $m=80$, roughly $2^{0.22m}$ between
+these two sizes; at $m=88$ and $96$ every run reached the limit. Rerunning the same script on 23 December 2026
+reproduced every count exactly. A second run with seven graphs per core size, used in v4, had chains of one vertex at
+$m=12$ and $16$, below the range $k\ge2$ of \S\ref{sec:low}, and fitted its rate including runs stopped at the limit.
+Corrected for v5 (those two sizes rerun with $k=2$; least-squares fit of $\log_2$ of the median only over the sizes
+$m=12$ to $72$, where no run reached the limit), the rate is $2^{0.21m}$ (slope $0.205$; $0.204$ over all individual
+runs). At $m=76$ and $80$, five and six of seven runs reached the limit, so their medians are only lower bounds and are
+not fitted. No run found a satisfying assignment. These are small sizes, and the rate in $m$ is not a test of the
+asymptotic exponent; the check shows only that the formulas are hard in practice for a CDCL solver.
+
+\paragraph{Gaussian elimination.} Tseitin formulas are linear systems over $\mathbb{F}_2$, so Gaussian elimination
+solves them in polynomial time, and Theorem~\ref{thm:res} is a statement about resolution only. On the same formulas
+CryptoMiniSat~5.18.1~\cite{cms}, which combines CDCL with Gauss--Jordan elimination, refuted every instance in at most
+$0.31$\,s with no conflicts for $m\ge40$, up to $m=1024$ ($18{,}432$ variables; seven graphs per size). With
+Gauss--Jordan elimination switched off it behaved like CaDiCaL: most runs from $m=80$ on hit the 60\,s limit. Extending
+Theorem~\ref{thm:res} to Res($\oplus$) would require different hard formulas; Theorem~\ref{thm:sep} gives such a
+family for the comparison with the announced algorithms.
+
+\section{Main result 2: resolution against the announced algorithms}\label{sec:sep}
+The formulas of Theorem~\ref{thm:res} are Tseitin formulas, which Gaussian elimination solves in polynomial time, so a
+gap between resolution and other algorithms on them says little. We now give a family with no such shortcut.
+Following Kundu et al.~\cite{kpsxz}, we state the comparison under an explicit premise on running time, so that it
+holds whatever the status of the announced proofs.
+
+\smallskip\noindent\textbf{Premise (P).} There is an algorithm that decides satisfiability of 3-CNFs with $N$ variables
+and $M\le cN$ clauses, for a constant $c$, in time $2^{O_c(N/\sqrt{\log N})}$.
+\smallskip
+
+(P) is claimed in~\cite{an} (Main Theorem: time $2^{O(M/\sqrt{\log M})}$ in the number $M$ of clauses of a 3-CNF, and
+counting) and in~\cite{oa} (Theorem~1.1: time $2^{O(N/\sqrt{\log N})}$ when $M\le DN$, and counting). The author has
+not verified either proof.
+
+
 \begin{theorem}[separation]\label{thm:sep}
 For every real $d>1$ there are $C=C(d)$ and, for infinitely many $n$, unsatisfiable CNFs $F'\in\cG_{d,C}$ on $n$
 variables, with clauses of width at most 3, such that
 \begin{enumerate}
 \item[(a)] every resolution refutation of $F'$, and hence every CDCL run on $F'$, has size $2^{\Omega(n^{1-1/d}\log n)}$;
-\item[(b)] if the Main Theorem of~\cite{an} holds (or Theorem~1.1 of~\cite{oa} for bounded clause density), then
-equivalent-literal substitution followed by that algorithm decides $F'$, and counts its satisfying assignments, in
-time $2^{O(n^{1-1/d}\sqrt{\log n})}$;
+\item[(b)] under (P), equivalent-literal substitution followed by that algorithm decides $F'$ in time
+$2^{O(n^{1-1/d}\sqrt{\log n})}$ (and counts its satisfying assignments, if the algorithm counts, as those
+of~\cite{an,oa} are claimed to);
 \item[(c)] $F'$ is not a linear system: its core is a random 3-CNF.
 \end{enumerate}
 \end{theorem}
@@ -365,9 +445,8 @@ A CDCL run yields a resolution refutation of size polynomial in its length, whic
 
 \emph{Upper bound.} The 2-clauses of $F'$ (the equality chains and Tovey's cycles) make each chain and each cycle a
 strongly connected class of its binary implication graph. Equivalent-literal substitution, which replaces each such
-class by one variable, takes polynomial time, keeps the number of satisfying assignments, and returns $H$. By the
-Main Theorem of~\cite{an} with $k=3$ and $cN$ clauses, $H$ is decided and counted in time
-$2^{O(N/\sqrt{\log N})}$; Theorem~1.1 of~\cite{oa} gives the same bound since $H$ has density $c$. As
+class by one variable, takes polynomial time, keeps the number of satisfying assignments, and returns $H$, which
+has $N$ variables and $cN$ clauses. By (P), $H$ is decided in time $2^{O(N/\sqrt{\log N})}$. As
 $\log N=\Theta(\log n)$, this is $2^{O(n^{1-1/d}\log n/\sqrt{\log n})}=2^{O(n^{1-1/d}\sqrt{\log n})}$, which gives (b).
 Part (c) holds by construction.
 \end{proof}
@@ -378,9 +457,14 @@ $2^{O(N/\sqrt{\log N})}$, follows directly from~\cite{cs88} and~\cite{an,oa}. Wh
 the gap sits: inside the class $\cG_{d,C}$, at the exponent $n^{1-1/d}\log n$ that Theorems~\ref{thm:up}
 and~\ref{thm:res} show is the exact worst case for resolution on this class. The new algorithms remove at least
 $\sqrt{\log n}$ from exactly the factor $\log n$.
-(ii) Part (b) depends on the correctness of~\cite{an} or~\cite{oa}, which the author has not verified. Parts (a) and
-(c) do not.
-(iii) Unlike Theorem~\ref{thm:res}, Theorem~\ref{thm:sep} has not yet been checked numerically.
+(ii) Parts (a) and (c) are unconditional. Part (b) is proved under (P); it describes the announced algorithms only if
+their proofs are correct. (iii) The saving is asymptotic only. Dias and Lima~\cite{dl} compute the constants in the
+proof of~\cite{oa} and find that for 3-CNFs of bounded density the certified bound beats brute force only for inputs far
+beyond any that can be written down; the authors of~\cite{an} say the same of their bound. Dias and Lima also show
+that the clause-product scheme they abstract from~\cite{oa} pays $2^{\Omega(n^{1/3})}$ on a single chain of 2-clauses;
+in (b) the chains are removed by substitution first, so this cost does not arise. (iv) Unlike Theorem~\ref{thm:res}, Theorem~\ref{thm:sep} has
+not been checked numerically; part (a) is a consequence of~\cite{cs88}, and part (b) cannot be tested, since the
+announced algorithms are not available as solvers.
 \end{remark}
 
 \section{Further observations (not claimed as new)}
@@ -409,7 +493,8 @@ For doubling hosts (e.g.\ $\mathbb{Z}^d$), $P_G=O(1)$, which recovers the known 
 $\log P_G=O(\log N)$, which recovers the bound of Gournay--Le~Coz. The covering step is standard, and the lemma may
 well be folklore. It is \emph{not} tight in between. For $\ell$ layers of an $a$-vertex expander joined layer to
 layer, then subdivided, $\log P_G$ stays near $\log a$, while the true separator is about
-$\min(\mathrm{bw}\cdot\ell,\,a)$: cutting between layers is cheap. In numerical tests with $a=512$, $d=2$ and $n$ up
+$\min(\mathrm{bw}\cdot\ell,\,a)$: cutting between layers is cheap. For products of graphs, bounds of this form are
+due to Benjamini, Schramm and Tim\'ar~\cite{bst}. In numerical tests with $a=512$, $d=2$ and $n$ up
 to $3\cdot10^5$, the cheapest cut of the contracted core matched this.
 
 \paragraph{Question R (range).} Is there an intrinsic, efficiently computable parameter $\rho(G)$ such that refuting unsatisfiable
@@ -433,7 +518,7 @@ with a solver of a different principle, CDCL conflicts (pooled $-0.33$; $-0.29$,
 this quantity coincides with the unfrozen-variable count of Zhou and Ma (2009), so the link is confirmed but the
 quantity is known. (b) The CaDiCaL check after Theorem~\ref{thm:res}. Observers built on the same reading did not
 outperform Glucose~\cite{glucose}, CaDiCaL~\cite{cadical} or CryptoMiniSat~\cite{cms} as solvers.
-\section{Remarks and related work}
+\section{Remarks and related work}\label{sec:related}
 \begin{remark}
 The instances are subdivisions of bounded-degree graphs, whose geometry is exponential at scale $k$. The growth bound
 only sees $r^d$ once the chains are long enough. Separators must cut a hidden core of $\Theta(n^{1-1/d}\log n)$
@@ -448,14 +533,22 @@ $d$-dimensional grid graphs; their SAT-level grid result (Grid Embedded SAT) is 
 $\mathrm{tw}/\log\mathrm{tw}$ lower bound concerns large-domain CSP; our logarithm has a different origin and does not
 touch that open problem.
 
+\paragraph{Work around and after version~1.} Molter~\cite{molter} recovers several lower bounds with a logarithmic
+factor, such as $2^{o(t\log t)}$ for Chromatic Number by treewidth $t$, under FPT$\,\ne\,$W[1], which the refutations
+of ETH do not affect; whether the factor $\log n$ of Theorem~\ref{thm:low} can be recovered in this way is open.
+Aggarwal~\cite{agg} proposes hypotheses at the scale $n\log n$ for witness length rather than running time. Kundu et
+al.~\cite{kpsxz} derive subexponential parameterized algorithms from explicit premises on SAT running times, the form
+used in Theorem~\ref{thm:sep}. Dias and Lima~\cite{dl} analyse the constants of~\cite{oa}. None of these treats SAT on
+classes of bounded growth, and none overlaps the theorems here, as far as the author has found.
+
 \paragraph{Questions.}
 \begin{enumerate}
 \item[(i)] Is Theorem~\ref{thm:low} known, or folklore?
 \item[(ii)] Does the same dichotomy (growth dimension versus Assouad--Nagata dimension) hold for other problems with
 $2^{O(\mathrm{tw})}$ algorithms, such as Independent Set or Hamiltonicity on bounded-growth graphs?
 \item[(iii)] What is the right statement for \emph{typical} growth, e.g.\ random geometric CNFs?
-\item[(iv)] Is Theorem~\ref{thm:res} (a direct corollary of Itsykson--Smirnov) worth stating, or already implicit
-in the literature?
+\item[(iv)] Theorem~\ref{thm:res} follows from Urquhart's theorem by a substitution. Is it already implicit in the
+literature?
 \item[(v)] Is Lemma~\ref{lem:pack} known? Does Question R have a natural answer?
 \end{enumerate}
 
@@ -469,10 +562,13 @@ empirical link accepted only when solvers built on different principles agree. K
 \paragraph{How to check these claims.} Every theorem in this note is proved in full here; no step is left to an
 unpublished argument. The numerical check of Section~\ref{sec:res} (CaDiCaL on the formulas of
 Theorem~\ref{thm:res}) can be rerun: the original script of 7 December 2026, its recorded output, the exact rerun of
-23 December 2026 and an independent seven-graph rerun are at \url{https://github.com/itsmecarbon/sat-growth-dimension}
-and in the Zenodo record of this version. They need Python with PySAT and networkx and run in minutes on a laptop.
-Theorem~\ref{thm:sep} and Corollary~\ref{cor:sh} have not been checked numerically. Corrections and pointers to
-earlier statements of these results are welcome.
+23 December 2026, the seven-graph rerun, its v5 correction (\texttt{cadical\_tseitin\_v5fix.py}) and the CryptoMiniSat
+run (\texttt{cms\_tseitin.py}) are at \url{https://github.com/itsmecarbon/sat-growth-dimension} and in the Zenodo record
+of this version. They need Python with PySAT and networkx (and the CryptoMiniSat binary for the last) and run in
+minutes on a laptop. Theorem~\ref{thm:sep} and Corollary~\ref{cor:sh} have not been checked numerically. Corrections, counterexamples and pointers to earlier statements of these results are welcome, by email or as
+issues on the GitHub repository; a confirmed error will be corrected in a new version with credit. Runs that failed or
+stopped at a limit are reported as such, and the scripts generate every instance from a fixed seed, so any reader can
+reproduce or extend the checks.
 
 \paragraph{Use of AI tools.} An AI model (Claude, Anthropic) was used in developing the proofs, analysis and drafting,
 under the author's direction. The author is responsible for the content.
@@ -498,14 +594,14 @@ refutations of Tseitin formulas for all constant-degree graphs, Comput. Complexi
 \bibitem{mun} A.~Munaro, Subdivided expanders and counterexamples to the Tree Product Conjecture, arXiv:2608.04659, 2026.
 \bibitem{cs88} V.~Chv\'atal, E.~Szemer\'edi, Many hard examples for resolution, J. ACM 35(4):759--768, 1988.
 \bibitem{tov} C.~Tovey, A simplified NP-complete satisfiability problem, Discrete Appl. Math. 1984.
-\bibitem{oa} OpenAI, The Exponential Time Hypothesis is false, preprint, October 2026,
+\bibitem{oa} OpenAI, The Exponential Time Hypothesis is false, preprint, 17 October 2026, revised 25 October 2026,
 \url{https://github.com/openai/math}.
-\bibitem{an} Anthropic, A $2^{o(n)}$ time algorithm for 3-SAT, Hexagon:2610.00577, October 2026,
+\bibitem{an} Anthropic, A $2^{o(n)}$ time algorithm for 3-SAT, Hexagon:2610.00577v1, 27 October 2026,
 \url{https://hexagonmath.org/2610.00577v1}.
 \bibitem{fm} anthropics/formal-math, GitHub issues \#36 and \#50 (October--November 2026),
 \url{https://github.com/anthropics/formal-math/issues/50}.
-\bibitem{sz} S.~Szeider, After ETH: the $k\times k$ Clique Hypothesis, Zenodo technical note, October 2026,
-doi:10.5281/zenodo.23797197.
+\bibitem{sz} S.~Szeider, After ETH: the $k\times k$ Clique Hypothesis, Zenodo technical note, 2026 (version~1: October
+2026; later versions exist), doi:10.5281/zenodo.23797197.
 \bibitem{mit} MIT Hardness Group, J.~Brunner, E.~D.~Demaine, F.~Frei, T.~Gomez, M.~Hecher, J.~Li, J.~Lynch, ETH is dead, long
 live SH, arXiv:2611.02650, 2026.
 \bibitem{ms} D.~Marx, A.~Sidiropoulos, The limited blessing of low dimensionality, SoCG 2014, 67--76.
@@ -513,5 +609,16 @@ live SH, arXiv:2611.02650, 2026.
 \bibitem{cadical} A.~Biere, T.~Faller, K.~Fazekas, M.~Fleury, N.~Froleyks, F.~Pollitt, CaDiCaL 2.0, CAV 2024, LNCS, 133--152 (the solver comparisons here used version 1.5.3).
 \bibitem{glucose} G.~Audemard, L.~Simon, Predicting learnt clauses quality in modern SAT solvers, IJCAI 2009.
 \bibitem{cms} M.~Soos, K.~Nohl, C.~Castelluccia, Extending SAT solvers to cryptographic problems, SAT 2009, LNCS 5584, 244--257.
+\bibitem{urq} A.~Urquhart, Hard examples for resolution, J. ACM 34(1):209--219, 1987.
+\bibitem{bw} E.~Ben-Sasson, A.~Wigderson, Short proofs are narrow---resolution made simple, J. ACM 48(2):149--169, 2001.
+\bibitem{pd} K.~Pipatsrisawat, A.~Darwiche, On the power of clause-learning SAT solvers as resolution engines, Artificial Intelligence 175(2):512--525, 2011.
+\bibitem{aft} A.~Atserias, J.~K.~Fichte, M.~Thurley, Clause-learning algorithms with many restarts and bounded-width resolution, J. Artif. Intell. Res. 40:353--373, 2011.
+\bibitem{bartal} Y.~Bartal, Probabilistic approximation of metric spaces and its algorithmic applications, FOCS 1996, 184--193.
+\bibitem{mpx} G.~L.~Miller, R.~Peng, S.~C.~Xu, Parallel graph decompositions using random shifts, SPAA 2013, 196--203.
+\bibitem{mttv} G.~L.~Miller, S.-H.~Teng, W.~Thurston, S.~A.~Vavasis, Separators for sphere-packings and nearest neighbor graphs, J. ACM 44(1):1--29, 1997.
+\bibitem{dl} F.~Dias, Y.~Lima, Limits and constants of OpenAI's claimed ETH refutation, arXiv:2611.00517, 2026.
+\bibitem{kpsxz} M.~Kundu, F.~Panolan, S.~Saurabh, J.~Xue, M.~Zehavi, After ETH: foundations of subexponential parameterized algorithms, arXiv:2612.03668, 2026.
+\bibitem{molter} H.~Molter, Running-time lower bounds under FPT${}\ne{}$W[1], arXiv:2611.26080, 2026.
+\bibitem{agg} D.~Aggarwal, Unpredictability in fine-grained complexity: the linear and quasilinear witness hypotheses, arXiv:2612.19657, 2026.
 \end{thebibliography}
 \end{document}

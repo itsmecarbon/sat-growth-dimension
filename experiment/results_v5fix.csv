@@ -1,0 +1,127 @@
+m,seed,k,n,capped,conflicts,source
+12,0,2,54,False,78,rerun k=2
+12,1,2,54,False,32,rerun k=2
+12,2,2,54,False,26,rerun k=2
+12,3,2,54,False,46,rerun k=2
+12,4,2,54,False,57,rerun k=2
+12,5,2,54,False,73,rerun k=2
+12,6,2,54,False,85,rerun k=2
+16,0,2,72,False,150,rerun k=2
+16,1,2,72,False,83,rerun k=2
+16,2,2,72,False,71,rerun k=2
+16,3,2,72,False,90,rerun k=2
+16,4,2,72,False,108,rerun k=2
+16,5,2,72,False,122,rerun k=2
+16,6,2,72,False,146,rerun k=2
+20,0,2,90,False,107,results.csv
+20,1,2,90,False,150,results.csv
+20,2,2,90,False,132,results.csv
+20,3,2,90,False,252,results.csv
+20,4,2,90,False,203,results.csv
+20,5,2,90,False,288,results.csv
+20,6,2,90,False,175,results.csv
+24,0,2,108,False,723,results.csv
+24,1,2,108,False,264,results.csv
+24,2,2,108,False,418,results.csv
+24,3,2,108,False,277,results.csv
+24,4,2,108,False,734,results.csv
+24,5,2,108,False,167,results.csv
+24,6,2,108,False,794,results.csv
+28,0,2,126,False,391,results.csv
+28,1,2,126,False,354,results.csv
+28,2,2,126,False,378,results.csv
+28,3,2,126,False,309,results.csv
+28,4,2,126,False,965,results.csv
+28,5,2,126,False,1263,results.csv
+28,6,2,126,False,2466,results.csv
+32,0,2,144,False,1945,results.csv
+32,1,2,144,False,457,results.csv
+32,2,2,144,False,603,results.csv
+32,3,2,144,False,696,results.csv
+32,4,2,144,False,1043,results.csv
+32,5,2,144,False,1066,results.csv
+32,6,2,144,False,620,results.csv
+36,0,2,162,False,1733,results.csv
+36,1,2,162,False,3266,results.csv
+36,2,2,162,False,1773,results.csv
+36,3,2,162,False,1337,results.csv
+36,4,2,162,False,1608,results.csv
+36,5,2,162,False,4248,results.csv
+36,6,2,162,False,1050,results.csv
+40,0,2,180,False,1108,results.csv
+40,1,2,180,False,4145,results.csv
+40,2,2,180,False,525,results.csv
+40,3,2,180,False,12503,results.csv
+40,4,2,180,False,964,results.csv
+40,5,2,180,False,2102,results.csv
+40,6,2,180,False,3932,results.csv
+44,0,2,198,False,1847,results.csv
+44,1,2,198,False,8967,results.csv
+44,2,2,198,False,24586,results.csv
+44,3,2,198,False,7406,results.csv
+44,4,2,198,False,20245,results.csv
+44,5,2,198,False,1595,results.csv
+44,6,2,198,False,14020,results.csv
+48,0,2,216,False,6512,results.csv
+48,1,2,216,False,11676,results.csv
+48,2,2,216,False,28005,results.csv
+48,3,2,216,False,6693,results.csv
+48,4,2,216,False,12568,results.csv
+48,5,2,216,False,5696,results.csv
+48,6,2,216,False,8793,results.csv
+52,0,2,234,False,34516,results.csv
+52,1,2,234,False,15901,results.csv
+52,2,2,234,False,12434,results.csv
+52,3,2,234,False,12450,results.csv
+52,4,2,234,False,16689,results.csv
+52,5,2,234,False,22878,results.csv
+52,6,2,234,False,4900,results.csv
+56,0,2,252,False,63673,results.csv
+56,1,2,252,False,8178,results.csv
+56,2,2,252,False,36574,results.csv
+56,3,2,252,False,27306,results.csv
+56,4,2,252,False,30583,results.csv
+56,5,2,252,False,57909,results.csv
+56,6,2,252,False,9109,results.csv
+60,0,2,270,False,26871,results.csv
+60,1,2,270,False,17956,results.csv
+60,2,2,270,False,24419,results.csv
+60,3,2,270,False,31833,results.csv
+60,4,2,270,False,522191,results.csv
+60,5,2,270,False,152477,results.csv
+60,6,2,270,False,75752,results.csv
+64,0,2,288,False,45938,results.csv
+64,1,2,288,False,19051,results.csv
+64,2,2,288,False,25071,results.csv
+64,3,2,288,False,294444,results.csv
+64,4,2,288,False,11435,results.csv
+64,5,2,288,False,1456458,results.csv
+64,6,2,288,False,45773,results.csv
+68,0,2,306,False,669056,results.csv
+68,1,2,306,False,117949,results.csv
+68,2,2,306,False,12845,results.csv
+68,3,2,306,False,25793,results.csv
+68,4,2,306,False,50276,results.csv
+68,5,2,306,False,296630,results.csv
+68,6,2,306,False,104243,results.csv
+72,0,2,324,False,1932664,results.csv
+72,1,2,324,False,1793603,results.csv
+72,2,2,324,False,876806,results.csv
+72,3,2,324,False,1217496,results.csv
+72,4,2,324,False,352822,results.csv
+72,5,2,324,False,687595,results.csv
+72,6,2,324,False,37446,results.csv
+76,0,2,342,True,3000000,results.csv
+76,1,2,342,True,3000001,results.csv
+76,2,2,342,True,3000000,results.csv
+76,3,2,342,True,3000001,results.csv
+76,4,2,342,True,3000000,results.csv
+76,5,2,342,False,708427,results.csv
+76,6,2,342,False,1398023,results.csv
+80,0,3,480,True,3000000,results.csv
+80,1,3,480,True,3000001,results.csv
+80,2,3,480,True,3000001,results.csv
+80,3,3,480,False,323655,results.csv
+80,4,3,480,True,3000001,results.csv
+80,5,3,480,True,3000000,results.csv
+80,6,3,480,True,3000001,results.csv

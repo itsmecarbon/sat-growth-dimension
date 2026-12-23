@@ -1,0 +1,523 @@
+{
+ "date": "2026-12-23",
+ "solver": "CryptoMiniSat 5.18.1 binary",
+ "cms_sha256": "36d699ef3475e7275a3be576001f7559d65659c9726eb91f55b9a941b343ad17",
+ "d": 2,
+ "seeds_per_m": 7,
+ "time_limit_s": 60,
+ "parallel_workers": 14,
+ "python": "3.14.7",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "any_sat": false,
+ "by_mode": {
+  "cms_gauss": {
+   "12": {
+    "n_median": 36,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.272,
+    "max_seconds": 0.274,
+    "median_conflicts": 0
+   },
+   "16": {
+    "n_median": 48,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.06,
+    "max_seconds": 0.069,
+    "median_conflicts": 0
+   },
+   "20": {
+    "n_median": 90,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.062,
+    "max_seconds": 0.085,
+    "median_conflicts": 116
+   },
+   "24": {
+    "n_median": 108,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.07,
+    "max_seconds": 0.08,
+    "median_conflicts": 512
+   },
+   "28": {
+    "n_median": 126,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.071,
+    "max_seconds": 0.132,
+    "median_conflicts": 434
+   },
+   "32": {
+    "n_median": 144,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.078,
+    "max_seconds": 0.129,
+    "median_conflicts": 256
+   },
+   "36": {
+    "n_median": 162,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.081,
+    "max_seconds": 0.125,
+    "median_conflicts": 1394
+   },
+   "40": {
+    "n_median": 180,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.074,
+    "max_seconds": 0.097,
+    "median_conflicts": 0
+   },
+   "44": {
+    "n_median": 198,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.077,
+    "max_seconds": 0.105,
+    "median_conflicts": 0
+   },
+   "48": {
+    "n_median": 216,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.065,
+    "max_seconds": 0.086,
+    "median_conflicts": 0
+   },
+   "52": {
+    "n_median": 234,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.066,
+    "max_seconds": 0.086,
+    "median_conflicts": 0
+   },
+   "56": {
+    "n_median": 252,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.073,
+    "max_seconds": 0.091,
+    "median_conflicts": 0
+   },
+   "60": {
+    "n_median": 270,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.078,
+    "max_seconds": 0.1,
+    "median_conflicts": 0
+   },
+   "64": {
+    "n_median": 288,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.077,
+    "max_seconds": 0.099,
+    "median_conflicts": 0
+   },
+   "68": {
+    "n_median": 306,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.077,
+    "max_seconds": 0.09,
+    "median_conflicts": 0
+   },
+   "72": {
+    "n_median": 324,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.061,
+    "max_seconds": 0.073,
+    "median_conflicts": 0
+   },
+   "76": {
+    "n_median": 342,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.057,
+    "max_seconds": 0.083,
+    "median_conflicts": 0
+   },
+   "80": {
+    "n_median": 480,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.064,
+    "max_seconds": 0.088,
+    "median_conflicts": 0
+   },
+   "84": {
+    "n_median": 504,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.069,
+    "max_seconds": 0.071,
+    "median_conflicts": 0
+   },
+   "88": {
+    "n_median": 528,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.059,
+    "max_seconds": 0.076,
+    "median_conflicts": 0
+   },
+   "92": {
+    "n_median": 552,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.091,
+    "max_seconds": 0.194,
+    "median_conflicts": 0
+   },
+   "96": {
+    "n_median": 576,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.061,
+    "max_seconds": 0.195,
+    "median_conflicts": 0
+   },
+   "128": {
+    "n_median": 768,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.068,
+    "max_seconds": 0.073,
+    "median_conflicts": 0
+   },
+   "192": {
+    "n_median": 1440,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.076,
+    "max_seconds": 0.088,
+    "median_conflicts": 0
+   },
+   "256": {
+    "n_median": 1920,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.102,
+    "max_seconds": 0.125,
+    "median_conflicts": 0
+   },
+   "384": {
+    "n_median": 4032,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.101,
+    "max_seconds": 0.112,
+    "median_conflicts": 0
+   },
+   "512": {
+    "n_median": 6144,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.124,
+    "max_seconds": 0.158,
+    "median_conflicts": 0
+   },
+   "1024": {
+    "n_median": 18432,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.227,
+    "max_seconds": 0.305,
+    "median_conflicts": 0
+   }
+  },
+  "cms_nogauss": {
+   "12": {
+    "n_median": 36,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.271,
+    "max_seconds": 0.274,
+    "median_conflicts": 0
+   },
+   "16": {
+    "n_median": 48,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.065,
+    "max_seconds": 0.084,
+    "median_conflicts": 0
+   },
+   "20": {
+    "n_median": 90,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.067,
+    "max_seconds": 0.086,
+    "median_conflicts": 116
+   },
+   "24": {
+    "n_median": 108,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.068,
+    "max_seconds": 0.09,
+    "median_conflicts": 512
+   },
+   "28": {
+    "n_median": 126,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.067,
+    "max_seconds": 0.096,
+    "median_conflicts": 544
+   },
+   "32": {
+    "n_median": 144,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.096,
+    "max_seconds": 0.127,
+    "median_conflicts": 544
+   },
+   "36": {
+    "n_median": 162,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.096,
+    "max_seconds": 0.148,
+    "median_conflicts": 4282
+   },
+   "40": {
+    "n_median": 180,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.103,
+    "max_seconds": 0.219,
+    "median_conflicts": 4872
+   },
+   "44": {
+    "n_median": 198,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.137,
+    "max_seconds": 0.255,
+    "median_conflicts": 10848
+   },
+   "48": {
+    "n_median": 216,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.26,
+    "max_seconds": 1.187,
+    "median_conflicts": 28556
+   },
+   "52": {
+    "n_median": 234,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.141,
+    "max_seconds": 1.33,
+    "median_conflicts": 13578
+   },
+   "56": {
+    "n_median": 252,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.278,
+    "max_seconds": 1.265,
+    "median_conflicts": 27993
+   },
+   "60": {
+    "n_median": 270,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 0.733,
+    "max_seconds": 5.644,
+    "median_conflicts": 77584
+   },
+   "64": {
+    "n_median": 288,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 2.642,
+    "max_seconds": 23.525,
+    "median_conflicts": 168887
+   },
+   "68": {
+    "n_median": 306,
+    "unsat": 7,
+    "sat": 0,
+    "timeout": 0,
+    "median_seconds": 2.144,
+    "max_seconds": 6.747,
+    "median_conflicts": 139827
+   },
+   "72": {
+    "n_median": 324,
+    "unsat": 6,
+    "sat": 0,
+    "timeout": 1,
+    "median_seconds": 7.706,
+    "max_seconds": 60.027,
+    "median_conflicts": 463384
+   },
+   "76": {
+    "n_median": 342,
+    "unsat": 5,
+    "sat": 0,
+    "timeout": 2,
+    "median_seconds": 42.613,
+    "max_seconds": 60.357,
+    "median_conflicts": 1806323
+   },
+   "80": {
+    "n_median": 480,
+    "unsat": 1,
+    "sat": 0,
+    "timeout": 6,
+    "median_seconds": 60.023,
+    "max_seconds": 60.037,
+    "median_conflicts": 2587877
+   },
+   "84": {
+    "n_median": 504,
+    "unsat": 1,
+    "sat": 0,
+    "timeout": 6,
+    "median_seconds": 60.024,
+    "max_seconds": 60.034,
+    "median_conflicts": 2673889
+   },
+   "88": {
+    "n_median": 528,
+    "unsat": 2,
+    "sat": 0,
+    "timeout": 5,
+    "median_seconds": 60.02,
+    "max_seconds": 60.112,
+    "median_conflicts": 2674916
+   },
+   "92": {
+    "n_median": 552,
+    "unsat": 0,
+    "sat": 0,
+    "timeout": 7,
+    "median_seconds": 60.029,
+    "max_seconds": 60.163,
+    "median_conflicts": 2730211
+   },
+   "96": {
+    "n_median": 576,
+    "unsat": 0,
+    "sat": 0,
+    "timeout": 7,
+    "median_seconds": 60.053,
+    "max_seconds": 61.335,
+    "median_conflicts": 2914145
+   },
+   "128": {
+    "n_median": 768,
+    "unsat": 0,
+    "sat": 0,
+    "timeout": 7,
+    "median_seconds": 60.027,
+    "max_seconds": 61.338,
+    "median_conflicts": 2914146
+   },
+   "192": {
+    "n_median": 1440,
+    "unsat": 0,
+    "sat": 0,
+    "timeout": 7,
+    "median_seconds": 60.028,
+    "max_seconds": 60.171,
+    "median_conflicts": 2614241
+   },
+   "256": {
+    "n_median": 1920,
+    "unsat": 0,
+    "sat": 0,
+    "timeout": 7,
+    "median_seconds": 60.029,
+    "max_seconds": 60.038,
+    "median_conflicts": 2649057
+   },
+   "384": {
+    "n_median": 4032,
+    "unsat": 0,
+    "sat": 0,
+    "timeout": 7,
+    "median_seconds": 60.028,
+    "max_seconds": 60.16,
+    "median_conflicts": 2532064
+   },
+   "512": {
+    "n_median": 6144,
+    "unsat": 0,
+    "sat": 0,
+    "timeout": 7,
+    "median_seconds": 60.036,
+    "max_seconds": 60.119,
+    "median_conflicts": 2593766
+   },
+   "1024": {
+    "n_median": 18432,
+    "unsat": 0,
+    "sat": 0,
+    "timeout": 7,
+    "median_seconds": 60.048,
+    "max_seconds": 60.21,
+    "median_conflicts": 2537186
+   }
+  }
+ },
+ "script_sha256": "8aae9c317ddc20f980fb81047aa794d83393625a9973d49a153d9df4af2754d3"
+}
