@@ -1,0 +1,161 @@
+{'m': 12, 'seed': 0, 'k': 1, 'n': 36, 'clauses': 84, 'sat': False, 'capped': False, 'conflicts': 93, 'seconds': 0.001}
+{'m': 12, 'seed': 1, 'k': 1, 'n': 36, 'clauses': 84, 'sat': False, 'capped': False, 'conflicts': 53, 'seconds': 0.001}
+{'m': 12, 'seed': 2, 'k': 1, 'n': 36, 'clauses': 84, 'sat': False, 'capped': False, 'conflicts': 25, 'seconds': 0.001}
+{'m': 12, 'seed': 3, 'k': 1, 'n': 36, 'clauses': 84, 'sat': False, 'capped': False, 'conflicts': 74, 'seconds': 0.001}
+{'m': 12, 'seed': 4, 'k': 1, 'n': 36, 'clauses': 84, 'sat': False, 'capped': False, 'conflicts': 65, 'seconds': 0.001}
+{'m': 12, 'seed': 5, 'k': 1, 'n': 36, 'clauses': 84, 'sat': False, 'capped': False, 'conflicts': 80, 'seconds': 0.001}
+{'m': 12, 'seed': 6, 'k': 1, 'n': 36, 'clauses': 84, 'sat': False, 'capped': False, 'conflicts': 92, 'seconds': 0.001}
+{'m': 16, 'seed': 0, 'k': 1, 'n': 48, 'clauses': 112, 'sat': False, 'capped': False, 'conflicts': 140, 'seconds': 0.001}
+{'m': 16, 'seed': 1, 'k': 1, 'n': 48, 'clauses': 112, 'sat': False, 'capped': False, 'conflicts': 77, 'seconds': 0.001}
+{'m': 16, 'seed': 2, 'k': 1, 'n': 48, 'clauses': 112, 'sat': False, 'capped': False, 'conflicts': 181, 'seconds': 0.001}
+{'m': 16, 'seed': 3, 'k': 1, 'n': 48, 'clauses': 112, 'sat': False, 'capped': False, 'conflicts': 134, 'seconds': 0.001}
+{'m': 16, 'seed': 4, 'k': 1, 'n': 48, 'clauses': 112, 'sat': False, 'capped': False, 'conflicts': 84, 'seconds': 0.001}
+{'m': 16, 'seed': 5, 'k': 1, 'n': 48, 'clauses': 112, 'sat': False, 'capped': False, 'conflicts': 136, 'seconds': 0.001}
+{'m': 16, 'seed': 6, 'k': 1, 'n': 48, 'clauses': 112, 'sat': False, 'capped': False, 'conflicts': 51, 'seconds': 0.001}
+{'m': 20, 'seed': 0, 'k': 2, 'n': 90, 'clauses': 200, 'sat': False, 'capped': False, 'conflicts': 107, 'seconds': 0.001}
+{'m': 20, 'seed': 1, 'k': 2, 'n': 90, 'clauses': 200, 'sat': False, 'capped': False, 'conflicts': 150, 'seconds': 0.001}
+{'m': 20, 'seed': 2, 'k': 2, 'n': 90, 'clauses': 200, 'sat': False, 'capped': False, 'conflicts': 132, 'seconds': 0.001}
+{'m': 20, 'seed': 3, 'k': 2, 'n': 90, 'clauses': 200, 'sat': False, 'capped': False, 'conflicts': 252, 'seconds': 0.002}
+{'m': 20, 'seed': 4, 'k': 2, 'n': 90, 'clauses': 200, 'sat': False, 'capped': False, 'conflicts': 203, 'seconds': 0.002}
+{'m': 20, 'seed': 5, 'k': 2, 'n': 90, 'clauses': 200, 'sat': False, 'capped': False, 'conflicts': 288, 'seconds': 0.002}
+{'m': 20, 'seed': 6, 'k': 2, 'n': 90, 'clauses': 200, 'sat': False, 'capped': False, 'conflicts': 175, 'seconds': 0.001}
+{'m': 24, 'seed': 0, 'k': 2, 'n': 108, 'clauses': 240, 'sat': False, 'capped': False, 'conflicts': 723, 'seconds': 0.005}
+{'m': 24, 'seed': 1, 'k': 2, 'n': 108, 'clauses': 240, 'sat': False, 'capped': False, 'conflicts': 264, 'seconds': 0.002}
+{'m': 24, 'seed': 2, 'k': 2, 'n': 108, 'clauses': 240, 'sat': False, 'capped': False, 'conflicts': 418, 'seconds': 0.003}
+{'m': 24, 'seed': 3, 'k': 2, 'n': 108, 'clauses': 240, 'sat': False, 'capped': False, 'conflicts': 277, 'seconds': 0.002}
+{'m': 24, 'seed': 4, 'k': 2, 'n': 108, 'clauses': 240, 'sat': False, 'capped': False, 'conflicts': 734, 'seconds': 0.004}
+{'m': 24, 'seed': 5, 'k': 2, 'n': 108, 'clauses': 240, 'sat': False, 'capped': False, 'conflicts': 167, 'seconds': 0.001}
+{'m': 24, 'seed': 6, 'k': 2, 'n': 108, 'clauses': 240, 'sat': False, 'capped': False, 'conflicts': 794, 'seconds': 0.005}
+{'m': 28, 'seed': 0, 'k': 2, 'n': 126, 'clauses': 280, 'sat': False, 'capped': False, 'conflicts': 391, 'seconds': 0.002}
+{'m': 28, 'seed': 1, 'k': 2, 'n': 126, 'clauses': 280, 'sat': False, 'capped': False, 'conflicts': 354, 'seconds': 0.003}
+{'m': 28, 'seed': 2, 'k': 2, 'n': 126, 'clauses': 280, 'sat': False, 'capped': False, 'conflicts': 378, 'seconds': 0.002}
+{'m': 28, 'seed': 3, 'k': 2, 'n': 126, 'clauses': 280, 'sat': False, 'capped': False, 'conflicts': 309, 'seconds': 0.002}
+{'m': 28, 'seed': 4, 'k': 2, 'n': 126, 'clauses': 280, 'sat': False, 'capped': False, 'conflicts': 965, 'seconds': 0.007}
+{'m': 28, 'seed': 5, 'k': 2, 'n': 126, 'clauses': 280, 'sat': False, 'capped': False, 'conflicts': 1263, 'seconds': 0.009}
+{'m': 28, 'seed': 6, 'k': 2, 'n': 126, 'clauses': 280, 'sat': False, 'capped': False, 'conflicts': 2466, 'seconds': 0.016}
+{'m': 32, 'seed': 0, 'k': 2, 'n': 144, 'clauses': 320, 'sat': False, 'capped': False, 'conflicts': 1945, 'seconds': 0.014}
+{'m': 32, 'seed': 1, 'k': 2, 'n': 144, 'clauses': 320, 'sat': False, 'capped': False, 'conflicts': 457, 'seconds': 0.003}
+{'m': 32, 'seed': 2, 'k': 2, 'n': 144, 'clauses': 320, 'sat': False, 'capped': False, 'conflicts': 603, 'seconds': 0.003}
+{'m': 32, 'seed': 3, 'k': 2, 'n': 144, 'clauses': 320, 'sat': False, 'capped': False, 'conflicts': 696, 'seconds': 0.004}
+{'m': 32, 'seed': 4, 'k': 2, 'n': 144, 'clauses': 320, 'sat': False, 'capped': False, 'conflicts': 1043, 'seconds': 0.006}
+{'m': 32, 'seed': 5, 'k': 2, 'n': 144, 'clauses': 320, 'sat': False, 'capped': False, 'conflicts': 1066, 'seconds': 0.006}
+{'m': 32, 'seed': 6, 'k': 2, 'n': 144, 'clauses': 320, 'sat': False, 'capped': False, 'conflicts': 620, 'seconds': 0.004}
+{'m': 36, 'seed': 0, 'k': 2, 'n': 162, 'clauses': 360, 'sat': False, 'capped': False, 'conflicts': 1733, 'seconds': 0.01}
+{'m': 36, 'seed': 1, 'k': 2, 'n': 162, 'clauses': 360, 'sat': False, 'capped': False, 'conflicts': 3266, 'seconds': 0.021}
+{'m': 36, 'seed': 2, 'k': 2, 'n': 162, 'clauses': 360, 'sat': False, 'capped': False, 'conflicts': 1773, 'seconds': 0.01}
+{'m': 36, 'seed': 3, 'k': 2, 'n': 162, 'clauses': 360, 'sat': False, 'capped': False, 'conflicts': 1337, 'seconds': 0.009}
+{'m': 36, 'seed': 4, 'k': 2, 'n': 162, 'clauses': 360, 'sat': False, 'capped': False, 'conflicts': 1608, 'seconds': 0.012}
+{'m': 36, 'seed': 5, 'k': 2, 'n': 162, 'clauses': 360, 'sat': False, 'capped': False, 'conflicts': 4248, 'seconds': 0.026}
+{'m': 36, 'seed': 6, 'k': 2, 'n': 162, 'clauses': 360, 'sat': False, 'capped': False, 'conflicts': 1050, 'seconds': 0.005}
+{'m': 40, 'seed': 0, 'k': 2, 'n': 180, 'clauses': 400, 'sat': False, 'capped': False, 'conflicts': 1108, 'seconds': 0.006}
+{'m': 40, 'seed': 1, 'k': 2, 'n': 180, 'clauses': 400, 'sat': False, 'capped': False, 'conflicts': 4145, 'seconds': 0.028}
+{'m': 40, 'seed': 2, 'k': 2, 'n': 180, 'clauses': 400, 'sat': False, 'capped': False, 'conflicts': 525, 'seconds': 0.003}
+{'m': 40, 'seed': 3, 'k': 2, 'n': 180, 'clauses': 400, 'sat': False, 'capped': False, 'conflicts': 12503, 'seconds': 0.073}
+{'m': 40, 'seed': 4, 'k': 2, 'n': 180, 'clauses': 400, 'sat': False, 'capped': False, 'conflicts': 964, 'seconds': 0.006}
+{'m': 40, 'seed': 5, 'k': 2, 'n': 180, 'clauses': 400, 'sat': False, 'capped': False, 'conflicts': 2102, 'seconds': 0.013}
+{'m': 40, 'seed': 6, 'k': 2, 'n': 180, 'clauses': 400, 'sat': False, 'capped': False, 'conflicts': 3932, 'seconds': 0.026}
+{'m': 44, 'seed': 0, 'k': 2, 'n': 198, 'clauses': 440, 'sat': False, 'capped': False, 'conflicts': 1847, 'seconds': 0.011}
+{'m': 44, 'seed': 1, 'k': 2, 'n': 198, 'clauses': 440, 'sat': False, 'capped': False, 'conflicts': 8967, 'seconds': 0.038}
+{'m': 44, 'seed': 2, 'k': 2, 'n': 198, 'clauses': 440, 'sat': False, 'capped': False, 'conflicts': 24586, 'seconds': 0.137}
+{'m': 44, 'seed': 3, 'k': 2, 'n': 198, 'clauses': 440, 'sat': False, 'capped': False, 'conflicts': 7406, 'seconds': 0.038}
+{'m': 44, 'seed': 4, 'k': 2, 'n': 198, 'clauses': 440, 'sat': False, 'capped': False, 'conflicts': 20245, 'seconds': 0.096}
+{'m': 44, 'seed': 5, 'k': 2, 'n': 198, 'clauses': 440, 'sat': False, 'capped': False, 'conflicts': 1595, 'seconds': 0.009}
+{'m': 44, 'seed': 6, 'k': 2, 'n': 198, 'clauses': 440, 'sat': False, 'capped': False, 'conflicts': 14020, 'seconds': 0.082}
+{'m': 48, 'seed': 0, 'k': 2, 'n': 216, 'clauses': 480, 'sat': False, 'capped': False, 'conflicts': 6512, 'seconds': 0.037}
+{'m': 48, 'seed': 1, 'k': 2, 'n': 216, 'clauses': 480, 'sat': False, 'capped': False, 'conflicts': 11676, 'seconds': 0.056}
+{'m': 48, 'seed': 2, 'k': 2, 'n': 216, 'clauses': 480, 'sat': False, 'capped': False, 'conflicts': 28005, 'seconds': 0.144}
+{'m': 48, 'seed': 3, 'k': 2, 'n': 216, 'clauses': 480, 'sat': False, 'capped': False, 'conflicts': 6693, 'seconds': 0.035}
+{'m': 48, 'seed': 4, 'k': 2, 'n': 216, 'clauses': 480, 'sat': False, 'capped': False, 'conflicts': 12568, 'seconds': 0.061}
+{'m': 48, 'seed': 5, 'k': 2, 'n': 216, 'clauses': 480, 'sat': False, 'capped': False, 'conflicts': 5696, 'seconds': 0.03}
+{'m': 48, 'seed': 6, 'k': 2, 'n': 216, 'clauses': 480, 'sat': False, 'capped': False, 'conflicts': 8793, 'seconds': 0.046}
+{'m': 52, 'seed': 0, 'k': 2, 'n': 234, 'clauses': 520, 'sat': False, 'capped': False, 'conflicts': 34516, 'seconds': 0.206}
+{'m': 52, 'seed': 1, 'k': 2, 'n': 234, 'clauses': 520, 'sat': False, 'capped': False, 'conflicts': 15901, 'seconds': 0.087}
+{'m': 52, 'seed': 2, 'k': 2, 'n': 234, 'clauses': 520, 'sat': False, 'capped': False, 'conflicts': 12434, 'seconds': 0.067}
+{'m': 52, 'seed': 3, 'k': 2, 'n': 234, 'clauses': 520, 'sat': False, 'capped': False, 'conflicts': 12450, 'seconds': 0.082}
+{'m': 52, 'seed': 4, 'k': 2, 'n': 234, 'clauses': 520, 'sat': False, 'capped': False, 'conflicts': 16689, 'seconds': 0.078}
+{'m': 52, 'seed': 5, 'k': 2, 'n': 234, 'clauses': 520, 'sat': False, 'capped': False, 'conflicts': 22878, 'seconds': 0.131}
+{'m': 52, 'seed': 6, 'k': 2, 'n': 234, 'clauses': 520, 'sat': False, 'capped': False, 'conflicts': 4900, 'seconds': 0.028}
+{'m': 56, 'seed': 0, 'k': 2, 'n': 252, 'clauses': 560, 'sat': False, 'capped': False, 'conflicts': 63673, 'seconds': 0.341}
+{'m': 56, 'seed': 1, 'k': 2, 'n': 252, 'clauses': 560, 'sat': False, 'capped': False, 'conflicts': 8178, 'seconds': 0.041}
+{'m': 56, 'seed': 2, 'k': 2, 'n': 252, 'clauses': 560, 'sat': False, 'capped': False, 'conflicts': 36574, 'seconds': 0.232}
+{'m': 56, 'seed': 3, 'k': 2, 'n': 252, 'clauses': 560, 'sat': False, 'capped': False, 'conflicts': 27306, 'seconds': 0.132}
+{'m': 56, 'seed': 4, 'k': 2, 'n': 252, 'clauses': 560, 'sat': False, 'capped': False, 'conflicts': 30583, 'seconds': 0.169}
+{'m': 56, 'seed': 5, 'k': 2, 'n': 252, 'clauses': 560, 'sat': False, 'capped': False, 'conflicts': 57909, 'seconds': 0.339}
+{'m': 56, 'seed': 6, 'k': 2, 'n': 252, 'clauses': 560, 'sat': False, 'capped': False, 'conflicts': 9109, 'seconds': 0.048}
+{'m': 60, 'seed': 0, 'k': 2, 'n': 270, 'clauses': 600, 'sat': False, 'capped': False, 'conflicts': 26871, 'seconds': 0.152}
+{'m': 60, 'seed': 1, 'k': 2, 'n': 270, 'clauses': 600, 'sat': False, 'capped': False, 'conflicts': 17956, 'seconds': 0.077}
+{'m': 60, 'seed': 2, 'k': 2, 'n': 270, 'clauses': 600, 'sat': False, 'capped': False, 'conflicts': 24419, 'seconds': 0.117}
+{'m': 60, 'seed': 3, 'k': 2, 'n': 270, 'clauses': 600, 'sat': False, 'capped': False, 'conflicts': 31833, 'seconds': 0.176}
+{'m': 60, 'seed': 4, 'k': 2, 'n': 270, 'clauses': 600, 'sat': False, 'capped': False, 'conflicts': 522191, 'seconds': 4.502}
+{'m': 60, 'seed': 5, 'k': 2, 'n': 270, 'clauses': 600, 'sat': False, 'capped': False, 'conflicts': 152477, 'seconds': 1.002}
+{'m': 60, 'seed': 6, 'k': 2, 'n': 270, 'clauses': 600, 'sat': False, 'capped': False, 'conflicts': 75752, 'seconds': 0.44}
+{'m': 64, 'seed': 0, 'k': 2, 'n': 288, 'clauses': 640, 'sat': False, 'capped': False, 'conflicts': 45938, 'seconds': 0.264}
+{'m': 64, 'seed': 1, 'k': 2, 'n': 288, 'clauses': 640, 'sat': False, 'capped': False, 'conflicts': 19051, 'seconds': 0.106}
+{'m': 64, 'seed': 2, 'k': 2, 'n': 288, 'clauses': 640, 'sat': False, 'capped': False, 'conflicts': 25071, 'seconds': 0.165}
+{'m': 64, 'seed': 3, 'k': 2, 'n': 288, 'clauses': 640, 'sat': False, 'capped': False, 'conflicts': 294444, 'seconds': 2.616}
+{'m': 64, 'seed': 4, 'k': 2, 'n': 288, 'clauses': 640, 'sat': False, 'capped': False, 'conflicts': 11435, 'seconds': 0.079}
+{'m': 64, 'seed': 5, 'k': 2, 'n': 288, 'clauses': 640, 'sat': False, 'capped': False, 'conflicts': 1456458, 'seconds': 13.865}
+{'m': 64, 'seed': 6, 'k': 2, 'n': 288, 'clauses': 640, 'sat': False, 'capped': False, 'conflicts': 45773, 'seconds': 0.298}
+{'m': 68, 'seed': 0, 'k': 2, 'n': 306, 'clauses': 680, 'sat': False, 'capped': False, 'conflicts': 669056, 'seconds': 5.679}
+{'m': 68, 'seed': 1, 'k': 2, 'n': 306, 'clauses': 680, 'sat': False, 'capped': False, 'conflicts': 117949, 'seconds': 0.703}
+{'m': 68, 'seed': 2, 'k': 2, 'n': 306, 'clauses': 680, 'sat': False, 'capped': False, 'conflicts': 12845, 'seconds': 0.073}
+{'m': 68, 'seed': 3, 'k': 2, 'n': 306, 'clauses': 680, 'sat': False, 'capped': False, 'conflicts': 25793, 'seconds': 0.124}
+{'m': 68, 'seed': 4, 'k': 2, 'n': 306, 'clauses': 680, 'sat': False, 'capped': False, 'conflicts': 50276, 'seconds': 0.276}
+{'m': 68, 'seed': 5, 'k': 2, 'n': 306, 'clauses': 680, 'sat': False, 'capped': False, 'conflicts': 296630, 'seconds': 1.923}
+{'m': 68, 'seed': 6, 'k': 2, 'n': 306, 'clauses': 680, 'sat': False, 'capped': False, 'conflicts': 104243, 'seconds': 0.573}
+{'m': 72, 'seed': 0, 'k': 2, 'n': 324, 'clauses': 720, 'sat': False, 'capped': False, 'conflicts': 1932664, 'seconds': 31.304}
+{'m': 72, 'seed': 1, 'k': 2, 'n': 324, 'clauses': 720, 'sat': False, 'capped': False, 'conflicts': 1793603, 'seconds': 19.913}
+{'m': 72, 'seed': 2, 'k': 2, 'n': 324, 'clauses': 720, 'sat': False, 'capped': False, 'conflicts': 876806, 'seconds': 10.899}
+{'m': 72, 'seed': 3, 'k': 2, 'n': 324, 'clauses': 720, 'sat': False, 'capped': False, 'conflicts': 1217496, 'seconds': 11.194}
+{'m': 72, 'seed': 4, 'k': 2, 'n': 324, 'clauses': 720, 'sat': False, 'capped': False, 'conflicts': 352822, 'seconds': 3.004}
+{'m': 72, 'seed': 5, 'k': 2, 'n': 324, 'clauses': 720, 'sat': False, 'capped': False, 'conflicts': 687595, 'seconds': 5.847}
+{'m': 72, 'seed': 6, 'k': 2, 'n': 324, 'clauses': 720, 'sat': False, 'capped': False, 'conflicts': 37446, 'seconds': 0.255}
+{'m': 76, 'seed': 0, 'k': 2, 'n': 342, 'clauses': 760, 'sat': None, 'capped': True, 'conflicts': 3000000, 'seconds': 38.305}
+{'m': 76, 'seed': 1, 'k': 2, 'n': 342, 'clauses': 760, 'sat': None, 'capped': True, 'conflicts': 3000001, 'seconds': 37.569}
+{'m': 76, 'seed': 2, 'k': 2, 'n': 342, 'clauses': 760, 'sat': None, 'capped': True, 'conflicts': 3000000, 'seconds': 48.015}
+{'m': 76, 'seed': 3, 'k': 2, 'n': 342, 'clauses': 760, 'sat': None, 'capped': True, 'conflicts': 3000001, 'seconds': 36.953}
+{'m': 76, 'seed': 4, 'k': 2, 'n': 342, 'clauses': 760, 'sat': None, 'capped': True, 'conflicts': 3000000, 'seconds': 34.837}
+{'m': 76, 'seed': 5, 'k': 2, 'n': 342, 'clauses': 760, 'sat': False, 'capped': False, 'conflicts': 708427, 'seconds': 6.695}
+{'m': 76, 'seed': 6, 'k': 2, 'n': 342, 'clauses': 760, 'sat': False, 'capped': False, 'conflicts': 1398023, 'seconds': 12.971}
+{'m': 80, 'seed': 0, 'k': 3, 'n': 480, 'clauses': 1040, 'sat': None, 'capped': True, 'conflicts': 3000000, 'seconds': 59.483}
+{'m': 80, 'seed': 1, 'k': 3, 'n': 480, 'clauses': 1040, 'sat': None, 'capped': True, 'conflicts': 3000001, 'seconds': 45.683}
+{'m': 80, 'seed': 2, 'k': 3, 'n': 480, 'clauses': 1040, 'sat': None, 'capped': True, 'conflicts': 3000001, 'seconds': 41.036}
+{'m': 80, 'seed': 3, 'k': 3, 'n': 480, 'clauses': 1040, 'sat': False, 'capped': False, 'conflicts': 323655, 'seconds': 2.5}
+{'m': 80, 'seed': 4, 'k': 3, 'n': 480, 'clauses': 1040, 'sat': None, 'capped': True, 'conflicts': 3000001, 'seconds': 40.262}
+{'m': 80, 'seed': 5, 'k': 3, 'n': 480, 'clauses': 1040, 'sat': None, 'capped': True, 'conflicts': 3000000, 'seconds': 43.838}
+{'m': 80, 'seed': 6, 'k': 3, 'n': 480, 'clauses': 1040, 'sat': None, 'capped': True, 'conflicts': 3000001, 'seconds': 39.903}
+{
+ "date": "2026-12-23",
+ "solver": "CaDiCaL 1.5.3 (PySAT cadical153)",
+ "pysat": "1.9.dev26",
+ "networkx": "3.7",
+ "python": "3.14.7",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "d": 2,
+ "seeds_per_m": 7,
+ "none_sat": true,
+ "capped_runs": 11,
+ "budget": 3000000,
+ "median_conflicts": {
+  "12": 74,
+  "16": 134,
+  "20": 175,
+  "24": 418,
+  "28": 391,
+  "32": 696,
+  "36": 1733,
+  "40": 2102,
+  "44": 8967,
+  "48": 8793,
+  "52": 15901,
+  "56": 30583,
+  "60": 31833,
+  "64": 45773,
+  "68": 104243,
+  "72": 876806,
+  "76": 3000000,
+  "80": 3000001
+ },
+ "log2_slope_per_core_vertex": 0.2204,
+ "script_sha256": "b20f4490297e48bbfb6786797c3a8219b2ed5e5b99434e416ebe87aae887577a"
+}
