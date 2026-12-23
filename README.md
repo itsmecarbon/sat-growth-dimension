@@ -1,7 +1,7 @@
 # The factor log n after ETH: tight resolution bounds for SAT in d dimensions
 
 Ajay Andrews, Carbon AI Labs. Preprint v4, 23 December 2026.
-First version: 9 December 2026, doi:[10.5281/zenodo.25014183](https://doi.org/10.5281/zenodo.25014183).
+This version: doi:[10.5281/zenodo.25551405](https://doi.org/10.5281/zenodo.25551405). First version: 9 December 2026, doi:[10.5281/zenodo.25014183](https://doi.org/10.5281/zenodo.25014183).
 
 ## The results
 On CNF formulas of growth dimension d (every ball of radius r in the primal graph holds at most C·r^d variables):
