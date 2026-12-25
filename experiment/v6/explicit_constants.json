@@ -1,0 +1,122 @@
+[
+ {
+  "d": 1.5,
+  "C_label": "thin chains 96*2^d",
+  "C": 271.5290039756343,
+  "c": 1290.6,
+  "N1": 57550,
+  "crossover_vs_bruteforce": "2.64e+06"
+ },
+ {
+  "d": 1.5,
+  "C_label": "Thm res Tseitin 3*96*2^d",
+  "C": 814.5870119269028,
+  "c": 2684.6,
+  "N1": 204655,
+  "crossover_vs_bruteforce": "8.90e+06"
+ },
+ {
+  "d": 1.5,
+  "C_label": "C=5",
+  "C": 5,
+  "c": 90.0,
+  "N1": 428,
+  "crossover_vs_bruteforce": "2.80e+04"
+ },
+ {
+  "d": 2,
+  "C_label": "thin chains 96*2^d",
+  "C": 384,
+  "c": 378.5,
+  "N1": 543027,
+  "crossover_vs_bruteforce": "4.44e+07"
+ },
+ {
+  "d": 2,
+  "C_label": "Thm res Tseitin 3*96*2^d",
+  "C": 1152,
+  "c": 655.5,
+  "N1": 1930851,
+  "crossover_vs_bruteforce": "1.53e+08"
+ },
+ {
+  "d": 2,
+  "C_label": "tube formulas 2304",
+  "C": 2304,
+  "c": 927.1,
+  "N1": 4425560,
+  "crossover_vs_bruteforce": "3.31e+08"
+ },
+ {
+  "d": 2,
+  "C_label": "C=5",
+  "C": 5,
+  "c": 43.2,
+  "N1": 2524,
+  "crossover_vs_bruteforce": "2.96e+05"
+ },
+ {
+  "d": 3,
+  "C_label": "thin chains 96*2^d",
+  "C": 768,
+  "c": 124.7,
+  "N1": 74980527,
+  "crossover_vs_bruteforce": "2.69e+10"
+ },
+ {
+  "d": 3,
+  "C_label": "Thm res Tseitin 3*96*2^d",
+  "C": 2304,
+  "c": 179.9,
+  "N1": 279936551,
+  "crossover_vs_bruteforce": "9.39e+10"
+ },
+ {
+  "d": 3,
+  "C_label": "tube formulas 2304",
+  "C": 2304,
+  "c": 179.9,
+  "N1": 279936551,
+  "crossover_vs_bruteforce": "9.39e+10"
+ },
+ {
+  "d": 3,
+  "C_label": "C=5",
+  "C": 5,
+  "c": 23.3,
+  "N1": 131919,
+  "crossover_vs_bruteforce": "7.54e+07"
+ },
+ {
+  "d": 4,
+  "C_label": "thin chains 96*2^d",
+  "C": 1536,
+  "c": 73.5,
+  "N1": 15296150404,
+  "crossover_vs_bruteforce": "2.66e+13"
+ },
+ {
+  "d": 4,
+  "C_label": "Thm res Tseitin 3*96*2^d",
+  "C": 4608,
+  "c": 96.7,
+  "N1": 57107509468,
+  "crossover_vs_bruteforce": "9.35e+13"
+ },
+ {
+  "d": 4,
+  "C_label": "tube formulas 2304",
+  "C": 2304,
+  "c": 81.3,
+  "N1": 24915817213,
+  "crossover_vs_bruteforce": "4.23e+13"
+ },
+ {
+  "d": 4,
+  "C_label": "C=5",
+  "C": 5,
+  "c": 17.5,
+  "N1": 11183184,
+  "crossover_vs_bruteforce": "3.25e+10"
+ }
+]

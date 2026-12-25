@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "AND",
+  "t": 1,
+  "m": 64,
+  "unmix_s": 0.03,
+  "skeleton_clauses": 640,
+  "skel_gauss": [
+   "UNSAT",
+   0.04
+  ],
+  "skel_nogauss": [
+   "UNSAT",
+   0.26
+  ],
+  "total_s": 0.34
+ },
+ {
+  "kind": "AND",
+  "t": 1,
+  "m": 96,
+  "unmix_s": 0.05,
+  "skeleton_clauses": 1248,
+  "skel_gauss": [
+   "UNSAT",
+   0.05
+  ],
+  "skel_nogauss": [
+   null,
+   20.3
+  ],
+  "total_s": 20.41
+ },
+ {
+  "kind": "AND",
+  "t": 2,
+  "m": 12,
+  "unmix_s": 0.05,
+  "skeleton_clauses": 576,
+  "skel_gauss": [
+   "UNSAT",
+   0.05
+  ],
+  "skel_nogauss": [
+   "UNSAT",
+   9.16
+  ],
+  "total_s": 9.26
+ },
+ {
+  "kind": "AND",
+  "t": 2,
+  "m": 20,
+  "unmix_s": 0.09,
+  "skeleton_clauses": 1200,
+  "skel_gauss": [
+   "UNSAT",
+   0.06
+  ],
+  "skel_nogauss": [
+   null,
+   20.02
+  ],
+  "total_s": 20.18
+ },
+ {
+  "kind": "AND",
+  "t": 3,
+  "m": 8,
+  "unmix_s": 0.1,
+  "skeleton_clauses": 1056,
+  "skel_gauss": [
+   "UNSAT",
+   0.05
+  ],
+  "skel_nogauss": [
+   null,
+   20.02
+  ],
+  "total_s": 20.18
+ },
+ {
+  "kind": "MIX2",
+  "t": 1,
+  "m": 64,
+  "unmix_s": 0.03,
+  "skeleton_clauses": 640,
+  "skel_gauss": [
+   "UNSAT",
+   0.04
+  ],
+  "skel_nogauss": [
+   "UNSAT",
+   0.61
+  ],
+  "total_s": 0.69
+ },
+ {
+  "kind": "MIX2",
+  "t": 1,
+  "m": 96,
+  "unmix_s": 0.06,
+  "skeleton_clauses": 1248,
+  "skel_gauss": [
+   "UNSAT",
+   0.04
+  ],
+  "skel_nogauss": [
+   null,
+   20.05
+  ],
+  "total_s": 20.16
+ },
+ {
+  "kind": "MIX2",
+  "t": 2,
+  "m": 12,
+  "unmix_s": 0.05,
+  "skeleton_clauses": 576,
+  "skel_gauss": [
+   "UNSAT",
+   0.05
+  ],
+  "skel_nogauss": [
+   "UNSAT",
+   3.31
+  ],
+  "total_s": 3.41
+ },
+ {
+  "kind": "MIX2",
+  "t": 2,
+  "m": 20,
+  "unmix_s": 0.09,
+  "skeleton_clauses": 1200,
+  "skel_gauss": [
+   "UNSAT",
+   0.06
+  ],
+  "skel_nogauss": [
+   null,
+   20.02
+  ],
+  "total_s": 20.18
+ },
+ {
+  "kind": "MIX2",
+  "t": 3,
+  "m": 8,
+  "unmix_s": 0.11,
+  "skeleton_clauses": 1056,
+  "skel_gauss": [
+   "UNSAT",
+   0.05
+  ],
+  "skel_nogauss": [
+   null,
+   20.75
+  ],
+  "total_s": 20.92
+ }
+]

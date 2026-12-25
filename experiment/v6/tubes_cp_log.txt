@@ -1,0 +1,12 @@
+{'t': 1, 'm': 16, 'k': 2, 'tm': 16, 'plain_CuttingPlanes': ('UNSAT', 0.28, 112), 'plain_Resolution': ('UNSAT', 1.15, 137), 'and_CuttingPlanes': ('UNSAT', 0.47, 4635), 'and_Resolution': ('UNSAT', 1.29, 4653)} total 3s
+{'t': 1, 'm': 24, 'k': 2, 'tm': 24, 'plain_CuttingPlanes': ('UNSAT', 0.32, 790), 'plain_Resolution': ('UNSAT', 1.2, 758), 'and_CuttingPlanes': ('UNSAT', 1.17, 33546), 'and_Resolution': ('UNSAT', 1.43, 12079)} total 7s
+{'t': 1, 'm': 32, 'k': 2, 'tm': 32, 'plain_CuttingPlanes': ('UNSAT', 0.34, 1152), 'plain_Resolution': ('UNSAT', 1.22, 1578), 'and_CuttingPlanes': ('UNSAT', 5.6, 204217), 'and_Resolution': ('UNSAT', 1.62, 21195)} total 16s
+{'t': 1, 'm': 48, 'k': 2, 'tm': 48, 'plain_CuttingPlanes': ('UNSAT', 2.58, 75766), 'plain_Resolution': ('UNSAT', 2.28, 37363), 'and_CuttingPlanes': (None, 60.11, None), 'and_Resolution': (None, 61.05, None)} total 142s
+{'t': 1, 'm': 64, 'k': 2, 'tm': 64, 'plain_CuttingPlanes': ('UNSAT', 9.87, 299618), 'plain_Resolution': ('UNSAT', 3.08, 67993), 'and_CuttingPlanes': (None, 60.1, None), 'and_Resolution': (None, 61.04, None)} total 276s
+{'t': 2, 'm': 8, 'k': 2, 'tm': 16, 'plain_CuttingPlanes': ('UNSAT', 0.56, 10371), 'plain_Resolution': ('UNSAT', 1.33, 6225), 'and_CuttingPlanes': (None, 60.11, None), 'and_Resolution': ('UNSAT', 17.0, 721711)} total 355s
+{'t': 2, 'm': 10, 'k': 2, 'tm': 20, 'plain_CuttingPlanes': ('UNSAT', 0.99, 34596), 'plain_Resolution': ('UNSAT', 1.37, 12141), 'and_CuttingPlanes': (None, 60.11, None), 'and_Resolution': ('UNSAT', 48.27, 1615602)} total 466s
+{'t': 2, 'm': 12, 'k': 2, 'tm': 24, 'plain_CuttingPlanes': ('UNSAT', 3.46, 213529), 'plain_Resolution': ('UNSAT', 1.41, 15374), 'and_CuttingPlanes': (None, 60.11, None), 'and_Resolution': (None, 61.04, None)} total 592s
+{'t': 2, 'm': 16, 'k': 2, 'tm': 32, 'plain_CuttingPlanes': ('UNSAT', 9.61, 570407), 'plain_Resolution': ('UNSAT', 2.85, 88012), 'and_CuttingPlanes': (None, 60.12, None), 'and_Resolution': (None, 61.04, None)} total 726s
+{'t': 3, 'm': 6, 'k': 3, 'tm': 18, 'plain_CuttingPlanes': (None, 60.11, None), 'plain_Resolution': ('UNSAT', 5.68, 216295), 'and_CuttingPlanes': (None, 60.12, None), 'and_Resolution': (None, 61.04, None)} total 913s
+{'t': 3, 'm': 8, 'k': 3, 'tm': 24, 'plain_CuttingPlanes': (None, 60.1, None), 'plain_Resolution': ('UNSAT', 38.81, 1030326), 'and_CuttingPlanes': (None, 60.11, None), 'and_Resolution': (None, 61.04, None)} total 1133s
+done 1133s
