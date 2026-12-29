@@ -63,6 +63,7 @@ The v6 scripts here read tool locations from `CMS_BIN`, `JAVA_BIN` and `SAT4J_DI
 If you find an error, or an earlier statement of these results, please open an issue or email ajayandrews@carbonailabs.in. Corrections are credited by name.
 
 ## Related work by the author
+- BSD and the domino chain: "Reading the Rank", "One Log Unit" and "DPIT and the First Domino" (three preprints, sealed predictions, check reports): [itsmecarbon/dpit-bsd-first-domino](https://github.com/itsmecarbon/dpit-bsd-first-domino)
 - DPIT, "Reading a Hidden Dimension from Inside" (the work this note grew out of): doi:[10.5281/zenodo.25013942](https://doi.org/10.5281/zenodo.25013942), [alphaXiv](https://www.alphaxiv.org/abs/2612.reading-a-hidden-dimension-from-inside)
 - "P vs NP through DPIT: both sides, connected" (summary): doi:[10.5281/zenodo.25031352](https://doi.org/10.5281/zenodo.25031352)
 
